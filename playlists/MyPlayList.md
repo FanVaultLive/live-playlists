@@ -6,8 +6,11 @@
 
 || 2026-04-24 (release date) | [City of the Sun, *Under the Moon* (album) ](https://listenbrainz.org/album/07b20f2d-f626-4785-8c8a-35d2352b79a3) 
 
-|  | 2026-05-22 (release date) | [City of the Sun, *Audiotree Live* (live EP)](https://listenbrainz.org/album/841141b6-7756-4812-b68e-38d940bd997a) | Live recording from an anchor artist | Metadata only |
+|  | 2026-05-22 (release date) | [City of the Sun, *Audiotree Live* (live EP)](https://listenbrainz.org/album/841141b6-7756-4812-b68e-38d940bd997a) 
 
+| City of the Sun, *Under the Moon* (album) | 2026-04-24 (release date) | [ City of the Sun, *Under the Moon* (album) ListenBrainz](https://listenbrainz.org/album/07b20f2d-f626-4785-8c8a-35d2352b79a3) | New album from one of your anchor artists | Metadata only |
+
+[City of the Sun ListenBrainz page](https://listenbrainz.org/artist/055012f8-421f-448e-9741-23e8d82638f2/).
 
 
 ## Hermanos Gutiérrez — Live on KEXP
@@ -30,10 +33,7 @@ Still listening. Even my wife loves it!
 | Jack Johnson & Hermanos Gutiérrez, *Drink The Water (from the SURFILMUSIC Soundtrack)* | 2026-03-13 (release date) | [ListenBrainz](https://listenbrainz.org/album/923a10e7-9275-47e5-8e25-255378bab244) | The same pairing, from a surf film soundtrack | Metadata only |
 | Hermanos Gutiérrez, *Los Ojos Del Cóndor* (album) | 2026-09-25 (release date) | [ListenBrainz](https://listenbrainz.org/album/5df27fb0-451d-4ef8-b3cc-a1af82c33e90) | Their newest album. ListenBrainz's summary says it is their seventh, on Easy Eye Sound | Metadata only |
 | Hermanos Gutiérrez feat. Leon Bridges, *Elegantly Wasted* | 2025-07-17 (release date) | [ListenBrainz](https://listenbrainz.org/album/71b61c67-8f52-40fd-a9ba-821fd3df107b) | Their guitar with a soul vocalist | Metadata only |
-| City of the Sun, *Under the Moon* (album) | 2026-04-24 (release date) | [ListenBrainz](https://listenbrainz.org/album/07b20f2d-f626-4785-8c8a-35d2352b79a3) | New album from one of your anchor artists | Metadata only |
 
-### Similar artists from ListenBrainz (City of the Sun page)
-City of the Sun ListenBrainz page](https://listenbrainz.org/artist/055012f8-421f-448e-9741-23e8d82638f2/).
 
 
 | Artist / title | Post date | Feed link | Why it matches | Type |
