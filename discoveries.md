@@ -1,4 +1,4 @@
-# My discoveries
+# Recent searches
 I'll run the discovery against RSSAmp only, since that's the one source you checked.
 
 I ran the discovery on RSSAmp only, since it was the one source you checked, and got 10 results. Some details are still unconfirmed and are marked that way in the report. The report is in **discovery-report-2026-12-15.md**, ready for you to review and copy into discoveries.md.
