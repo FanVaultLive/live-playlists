@@ -1,22 +1,4 @@
 # Recent searches
-I'll run the draft prompt as written: only RSSAmp is checked, so I'll search there for 1950s and early-60s beach, surf and exotica sounds and leave out the bands you excluded.
-
-# FanVault discovery report: The Roves, beach sound from the 50s and early 60s
-
-**Search date:** 2026-12-15
-**Sources checked in sources.md:** RSSAmp (only one checked). MusicBrainz, ListenBrainz and known RSS feeds were not searched.
-**Fan brief:** Liked The Roves' old beachy sound. No Beach Boys, Jack Johnson or Eagles. Wants music from the 1950s and early 60s, or modern takes on it.
-
-## Queries run (RSSAmp public search, mostly filtered to Music)
-`The Roves`, `Roves`, `surf`, `surf instrumental`, `doo-wop`, `exotica`, `rockabilly`, `hawaiian steel guitar`, `beach`, `Vintage Cool`
-
-## Access failures
-- **RSSAmp API** (`rssamp.com/api/search?q=`): blocked. The site's robots.txt doesn't allow automated fetching there. I used RSSAmp's public search pages instead (`/search` and `/search.md`). Every result below comes from those listings.
-- **WFMU playlist for The Roves' session:** the page says "This playlist is not yet available."
-- I didn't open the KEXP, radio1.rocks, archive.org or SomaFM pages. Their links are the ones RSSAmp lists. I didn't check that the audio plays.
-- "Roves" searches pulled in a lot of noise, such as Karl Rove and Rove travel miles. I left those out.
-
-## Results
 
 ### Seed: the band you found
 **1. The Roves, live set and interview on WFMU's Michael Shelley show**
