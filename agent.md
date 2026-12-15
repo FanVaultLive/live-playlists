@@ -1,3 +1,3 @@
 # My musical interests
 
-I've really been enjoying Hermanos Gutiérrez guitar work with his brother and City of the Sun  and Jack Johnson  kind of surf rock  but NOT beach boys.   I do like eagles and Jackson Browne  but   really lookng for good soulful guitar
+I've discovered the Roves  seems like an old beachy kind of sound.  I do NOT Want more BEach boys or jack johnson or eagles,    get me earlier stuff from the 50s and early 60s or modern interpretations.  
