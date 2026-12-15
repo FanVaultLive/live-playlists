@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Discoveries",
+    "url": "https://example.github.io/fan-smart-bundle/discoveries.html",
+    "markdown": "https://example.github.io/fan-smart-bundle/discoveries.md"
+  },
+  {
+    "title": "My Playlist",
+    "url": "https://example.github.io/fan-smart-bundle/playlists/MyPlayList.html",
+    "markdown": "https://example.github.io/fan-smart-bundle/playlists/MyPlayList.md"
+  },
+  {
+    "title": "Follow & Respond",
+    "url": "https://example.github.io/fan-smart-bundle/follow.html",
+    "markdown": "https://example.github.io/fan-smart-bundle/follow.md"
+  },
+  {
+    "title": "Credits & Provenance",
+    "url": "https://example.github.io/fan-smart-bundle/credits.html",
+    "markdown": "https://example.github.io/fan-smart-bundle/credits.md"
+  },
+  {
+    "title": "Make It Yours",
+    "url": "https://example.github.io/fan-smart-bundle/README.html",
+    "markdown": "https://example.github.io/fan-smart-bundle/README.md"
+  },
+  {
+    "title": "Open Web Toolkit",
+    "url": "https://example.github.io/fan-smart-bundle/toolkit.html",
+    "markdown": "https://example.github.io/fan-smart-bundle/toolkit.md"
+  }
+]

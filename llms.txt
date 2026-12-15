@@ -1,0 +1,8 @@
+# My Music Discoveries
+
+- [Discoveries](https://example.github.io/fan-smart-bundle/discoveries.md)
+- [My Playlist](https://example.github.io/fan-smart-bundle/playlists/MyPlayList.md)
+- [Follow & Respond](https://example.github.io/fan-smart-bundle/follow.md)
+- [Credits & Provenance](https://example.github.io/fan-smart-bundle/credits.md)
+- [Make It Yours](https://example.github.io/fan-smart-bundle/README.md)
+- [Open Web Toolkit](https://example.github.io/fan-smart-bundle/toolkit.md)

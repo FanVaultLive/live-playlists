@@ -1,0 +1,155 @@
+{
+  "title": "My Music Discoveries",
+  "files": [
+    {
+      "path": "AI-INSTRUCTIONS.html",
+      "href": "AI-INSTRUCTIONS.html",
+      "url": "https://example.github.io/fan-smart-bundle/AI-INSTRUCTIONS.html"
+    },
+    {
+      "path": "AI-INSTRUCTIONS.md",
+      "href": "AI-INSTRUCTIONS.md",
+      "url": "https://example.github.io/fan-smart-bundle/AI-INSTRUCTIONS.md"
+    },
+    {
+      "path": "README.html",
+      "href": "README.html",
+      "url": "https://example.github.io/fan-smart-bundle/README.html"
+    },
+    {
+      "path": "README.md",
+      "href": "README.md",
+      "url": "https://example.github.io/fan-smart-bundle/README.md"
+    },
+    {
+      "path": "agent.md",
+      "href": "agent.md",
+      "url": "https://example.github.io/fan-smart-bundle/agent.md"
+    },
+    {
+      "path": "collection.json",
+      "href": "collection.json",
+      "url": "https://example.github.io/fan-smart-bundle/collection.json"
+    },
+    {
+      "path": "collection.opml",
+      "href": "collection.opml",
+      "url": "https://example.github.io/fan-smart-bundle/collection.opml"
+    },
+    {
+      "path": "credits.html",
+      "href": "credits.html",
+      "url": "https://example.github.io/fan-smart-bundle/credits.html"
+    },
+    {
+      "path": "credits.md",
+      "href": "credits.md",
+      "url": "https://example.github.io/fan-smart-bundle/credits.md"
+    },
+    {
+      "path": "dirtree.html",
+      "href": "dirtree.html",
+      "url": "https://example.github.io/fan-smart-bundle/dirtree.html"
+    },
+    {
+      "path": "dirtree.json",
+      "href": "dirtree.json",
+      "url": "https://example.github.io/fan-smart-bundle/dirtree.json"
+    },
+    {
+      "path": "dirtree.md",
+      "href": "dirtree.md",
+      "url": "https://example.github.io/fan-smart-bundle/dirtree.md"
+    },
+    {
+      "path": "discoveries.html",
+      "href": "discoveries.html",
+      "url": "https://example.github.io/fan-smart-bundle/discoveries.html"
+    },
+    {
+      "path": "discoveries.md",
+      "href": "discoveries.md",
+      "url": "https://example.github.io/fan-smart-bundle/discoveries.md"
+    },
+    {
+      "path": "feed.xml",
+      "href": "feed.xml",
+      "url": "https://example.github.io/fan-smart-bundle/feed.xml"
+    },
+    {
+      "path": "follow.html",
+      "href": "follow.html",
+      "url": "https://example.github.io/fan-smart-bundle/follow.html"
+    },
+    {
+      "path": "follow.md",
+      "href": "follow.md",
+      "url": "https://example.github.io/fan-smart-bundle/follow.md"
+    },
+    {
+      "path": "index.html",
+      "href": "index.html",
+      "url": "https://example.github.io/fan-smart-bundle/index.html"
+    },
+    {
+      "path": "llms.txt",
+      "href": "llms.txt",
+      "url": "https://example.github.io/fan-smart-bundle/llms.txt"
+    },
+    {
+      "path": "playlists/MyPlayList.html",
+      "href": "playlists/MyPlayList.html",
+      "url": "https://example.github.io/fan-smart-bundle/playlists/MyPlayList.html"
+    },
+    {
+      "path": "playlists/MyPlayList.md",
+      "href": "playlists/MyPlayList.md",
+      "url": "https://example.github.io/fan-smart-bundle/playlists/MyPlayList.md"
+    },
+    {
+      "path": "prompt.html",
+      "href": "prompt.html",
+      "url": "https://example.github.io/fan-smart-bundle/prompt.html"
+    },
+    {
+      "path": "prompt.md",
+      "href": "prompt.md",
+      "url": "https://example.github.io/fan-smart-bundle/prompt.md"
+    },
+    {
+      "path": "provenance.json",
+      "href": "provenance.json",
+      "url": "https://example.github.io/fan-smart-bundle/provenance.json"
+    },
+    {
+      "path": "sources.md",
+      "href": "sources.md",
+      "url": "https://example.github.io/fan-smart-bundle/sources.md"
+    },
+    {
+      "path": "style.css",
+      "href": "style.css",
+      "url": "https://example.github.io/fan-smart-bundle/style.css"
+    },
+    {
+      "path": "toolkit.html",
+      "href": "toolkit.html",
+      "url": "https://example.github.io/fan-smart-bundle/toolkit.html"
+    },
+    {
+      "path": "toolkit.md",
+      "href": "toolkit.md",
+      "url": "https://example.github.io/fan-smart-bundle/toolkit.md"
+    },
+    {
+      "path": "welcome.html",
+      "href": "welcome.html",
+      "url": "https://example.github.io/fan-smart-bundle/welcome.html"
+    },
+    {
+      "path": "welcome.md",
+      "href": "welcome.md",
+      "url": "https://example.github.io/fan-smart-bundle/welcome.md"
+    }
+  ]
+}
