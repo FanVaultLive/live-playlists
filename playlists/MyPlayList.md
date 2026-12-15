@@ -1,7 +1,5 @@
 # My Playlist
 
-# My Playlist
-
 ##City of the Sun
 
 || 2026-04-24 (release date) | [City of the Sun, *Under the Moon* (album) ](https://listenbrainz.org/album/07b20f2d-f626-4785-8c8a-35d2352b79a3) 
