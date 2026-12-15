@@ -1,4 +1,4 @@
-**My independent music discovery and curation station**
+Music discovery and curation
 
 Discover music, keep notes and share the songs you love. Edit your Markdown files to make this bundle yours.  You can share them with your friends.   AI integration is included and you can publish currently using github.io but with smart bundle no publishing is necessary as everything is included in my bundle -- free to you to use and enjoy and replicate with your own agents, curated lists and publishings.
 
