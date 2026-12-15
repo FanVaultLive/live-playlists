@@ -1,5 +1,19 @@
 # Open Web Toolkit
 
+## Discover music on the Open Web
+
+- [RSSAmp](https://rssamp.com/about): search indexed independent feeds and posts using its documented read-only search endpoint `https://rssamp.com/api/search?q=` plus URL-encoded keywords. Follow results to the original publisher. A feed listing is not proof of a playable recording.
+- [MusicBrainz](https://musicbrainz.org/doc/Search): identify artists, releases and recordings; metadata, not audio hosting.
+- [ListenBrainz](https://listenbrainz.readthedocs.io/en/latest/users/api/index.html): explore public listening activity, playlists and recommendations where accessible. Some endpoints require authentication; do not request private tokens. Respect service limits.
+- RSS / OPML: follow known publisher feeds or import subscription lists; neither is a global search engine.
+- llms.txt: optional guide to public content, not guaranteed indexing.
+
+Documentation reviewed December 15, 2026. Live discovery across all services has not been acceptance-tested. FeedLand and other existing toolkit links are optional and availability is not certified.
+
+## For fans
+Follow the three-file workflow in [README.md](README.md). Use the root-level prompt.md, not separate prompts per service.
+
+
 Your content. Your tools. Your choice. No integrations or installations required to enjoy this bundle offline.  Here is where you can learn about turning this zip file into a template for your own github.io url.
 
 ## Create and publish
@@ -25,15 +39,3 @@ Some of the things you should check out include:
 
 External services require an Internet connection and may require their own accounts. They are optional.
 
-## Discover music on the Open Web
-
-- [RSSAmp](https://rssamp.com/about): search indexed independent feeds and posts using its documented read-only search endpoint `https://rssamp.com/api/search?q=` plus URL-encoded keywords. Follow results to the original publisher. A feed listing is not proof of a playable recording.
-- [MusicBrainz](https://musicbrainz.org/doc/Search): identify artists, releases and recordings; metadata, not audio hosting.
-- [ListenBrainz](https://listenbrainz.readthedocs.io/en/latest/users/api/index.html): explore public listening activity, playlists and recommendations where accessible. Some endpoints require authentication; do not request private tokens. Respect service limits.
-- RSS / OPML: follow known publisher feeds or import subscription lists; neither is a global search engine.
-- llms.txt: optional guide to public content, not guaranteed indexing.
-
-Documentation reviewed December 15, 2026. Live discovery across all services has not been acceptance-tested. FeedLand and other existing toolkit links are optional and availability is not certified.
-
-## For fans
-Follow the three-file workflow in [README.md](README.md). Use the root-level prompt.md, not separate prompts per service.
