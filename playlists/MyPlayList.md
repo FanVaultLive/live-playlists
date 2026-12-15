@@ -10,6 +10,9 @@
 
 [City of the Sun ListenBrainz page](https://listenbrainz.org/artist/055012f8-421f-448e-9741-23e8d82638f2/).
 
+Sounds like Stevie Ray,  very cool| [Rodrigo y Gabriela](https://omny.fm/shows/kexp-live-performances-podcast/rodrigo-y-gabriela) 
+
+Smooth, late 60's MOD [Little Barrie & Malcolm Catto](https://omny.fm/shows/kexp-live-performances-podcast/little-barrie-malcolm-catto-live-on-kexp) 
 
 ## Hermanos Gutiérrez — Live on KEXP
 
@@ -36,10 +39,10 @@ Still listening. Even my wife loves it!
 
 | Artist / title | Post date | Feed link | Why it matches | Type |
 |---|---|---|---|---|
-| Rodrigo y Gabriela, KEXP session (includes "Electric Soul") | 2019-08-14 (recorded 2019-07-14) | [omny.fm](https://omny.fm/shows/kexp-live-performances-podcast/rodrigo-y-gabriela) | A Mexican acoustic guitar duo, the closest relative to Hermanos Gutiérrez in these results | Recording (podcast) |
+
 | Delvon Lamarr Organ Trio, KEXP session | 2017-07-26 (recorded 2017-05-13) | [kexp.org audio](http://media.kexp.org/podcasts/instudio/media/2017-07-20_delvon_lamarr_organ_trio_05-13-17_full_performance.mp3) | Instrumental soul with prominent guitar from Jimmy James | Recording (direct MP3 in the feed; not downloaded) |
-| Little Barrie & Malcolm Catto, live on KEXP | 2026-01-15 (recorded 2025-12-03) | [omny.fm](https://omny.fm/shows/kexp-live-performances-podcast/little-barrie-malcolm-catto-live-on-kexp) | Soulful, groove-based guitar trio | Recording (podcast) |
-| Mdou Moctar, KEXP session | 2019-10-16 (recorded 2018-05-25) | [omny.fm](https://omny.fm/shows/kexp-live-performances-podcast/mdou-moctar) | Hypnotic, soulful Saharan electric guitar | Recording (podcast) |
+
+
 | Stan Leonard (independent artist feed) | Not verified | [rssamp.com/stan-leonard](https://rssamp.com/stan-leonard) | Self-described composed and improvised instrumental guitar with a Spanish feel | Artist feed; individual releases not checked |
 | *Strings for Palestine*, review of a various-artists album | 2026-12-08 | [Americana UK](https://americana-uk.com/strings-for-palestine-various-artists-my-heart-keeps-walking-towards-you) | A review of a 27-track album of acoustic guitar instrumentals, useful for spotting players | Text only (review) |
 | Sascha Ende feat. Folkshade, *Still the River Knows* | 2026-08-11 | [feed item](https://funk.firobe.fr/library/tracks/168296) | Fingerpicked acoustic guitar folk | Recording, but Creative Commons library music rather than an artist release |
