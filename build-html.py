@@ -7,7 +7,7 @@ p=Path(__file__).resolve().parent
 out=p/'_site'
 if out.exists(): shutil.rmtree(out)
 out.mkdir()
-md=mistune.create_markdown(escape=True, plugins=['table','task_lists'])
+md=mistune.create_markdown(escape=True, plugins=['table','task_lists','url'])
 fan=(p/'agent.md').exists()
 def size_images(body):
     def apply(match):
