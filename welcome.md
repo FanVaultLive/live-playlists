@@ -1,9 +1,9 @@
-Music discovery and curation
+SmartBundles
 
-Discover music, keep notes and share the songs you love. Edit your Markdown files to make this bundle yours.  You can share them with your friends.   AI integration is included and you can publish currently using github.io but with smart bundle no publishing is necessary as everything is included in my bundle -- free to you to use and enjoy and replicate with your own agents, curated lists and publishings.
+Hi My Name is Brian and this is an experiment in Open Fandom that I want to share with you.  You can download a zip file, edit its content,  send AI agents to find music for you, bring it back, save it to your discoveries file and move it to Playlists, and it doesn't stop there.
 
-Hi My Name is Brian and this is an experiment in Open Fandom.
+With free github.io you can publish and offer your own smartbundle. Discover music, keep notes and share the songs you love. Edit your Markdown files and publish them at your github.io address.  No html required.   It's simple download open edit sources.md, agent.md and prompt.md and upload to claude code or your favorite AI with instructions   "Discover music for me according to instructions provided"
 
-THis fan bundle allows me to use my favorite AI to search open web services retrieve them and I can then include them in my playlist and share with my friends.
+It's that simple
 
-Called SmartBundles.
+SmartBundles
