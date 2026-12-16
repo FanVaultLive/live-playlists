@@ -1,51 +1,16 @@
 # Recent searches
 
-# FanVault discovery report: Jerry Jeff Walker–style country rock
+I save my AI searches here and move them to my playlists and discard what I don't want.  What is interesting is some of these sounds and musicians are from podcasts and radio shows that leads to literally hours of related music and musicians.  Instead of being spotify feed use SmarBundle rifle shot to find and save free sounds, create playlists and share them with famuly and friends.
+
+# My last FanVault discovery report was for one of my favorites: "Jerry Jeff Walker–style country rock"
 
 **Search date:** 2026-12-16
 **Fan brief:** New or up-and-coming musicians who sound like Jerry Jeff Walker: country rock with some hillbilly feel, good guitar and a solid backbeat. The fan wants them found through radio shows and broadcasts. **Excluded:** Billy Strings, The Wood Brothers, Bob Dylan.
 **Selected sources:** RSSAmp, MusicBrainz, ListenBrainz, Known RSS feeds
 
-## Queries and access
+Still working throught the following
 
-| Source | What was tried | Result |
-|---|---|---|
-| RSSAmp | `https://rssamp.com/api/search?q=outlaw country rock` and `?q=hillbilly country rock new artists` | **Failed.** The site's robots rules blocked the fetch. |
-| RSSAmp | Public topic pages `/topics/americana` and `/topics/country-music`, then the individual feed pages and the publishers' original pages | OK |
-| MusicBrainz | `/ws/2/artist/?query=tag:"outlaw country" AND begin:[2015 TO 2026]` and `/search?query=outlaw country&type=tag` | **Failed.** The site's robots rules blocked the fetch. |
-| MusicBrainz | Web search limited to musicbrainz.org: "Jerry Jeff Walker", "outlaw country Texas country rock", "Jason James", "Ags Connolly" | Partial. Found the Jerry Jeff Walker MBID. No reliable match for the newer artists. |
-| ListenBrainz | listenbrainz.org home page | Loaded, but it shows no public discovery links without JavaScript |
-| ListenBrainz | Public labs similar-artists dataset (`labs.api.listenbrainz.org/similar-artists`) for the Jerry Jeff Walker MBID | OK. 100 similar artists came back. No token was used. |
-| Known RSS feeds | Checked in the brief, but **no feed URLs were supplied** | Nothing to read. Add feed URLs to sources.md. |
-
-No unselected sources were used. Nothing was published, written to an outside service or downloaded.
-
----
-
-## Results: recordings and broadcasts you can listen to
-
-### 1. Jason James – *Cut The Chain* (album) 2026
-- **Listen:** YouTube video embedded in the review: https://www.youtube.com/watch?v=ujPX-Q0KpKg
-
-### 2. Admiral Radio – *Heirloom* (album)
-
-- **Original publisher:** https://threechordsandthetruthuk.blogspot.com/2026/09/album-review-admiral-radio-heirloom.html
-
-### 3. Dean Owens and the Sinners – *Our Favourite Sins* (album)
-
-- **Original publisher:** https://threechordsandthetruthuk.blogspot.com/2026/10/album-review-dean-owens-and-sinners-our.html
-
-### 4. Goldpine (Kassie and Ben Wilson), interview on *Southern Americana*
-
-- **Original publisher:** https://southernamericana.libsyn.com/goldpine-kassie-ben-wilson
-- **Listen (episode audio):** https://traffic.libsyn.com/secure/southernamericana/Goldpine.mp3?dest-id=1850324
-
-### 5. *Grateful Roots*, radio-style roots show (Buzzsprout)
-
-  - **Ep. 256** (2026-12-07): Kassi Vallazza, Alela Diane, Sarah McQuaid, Eleanor McEvoy, Brandy Clark. Audio: https://www.buzzsprout.com/261106/episodes/20015283-ep-256-grateful-roots.mp3
-  - **Ep. 252** (2026-08-03): a Charley Crockett special. Crockett plays rough-edged Texas country and is the strongest Jerry Jeff Walker fit in this feed. He is well established rather than brand new. https://rssamp.com/grateful-roots/read?p=Buzzsprout-19586451
   - **Ep. 249** (2026-05-04): an Ags Connolly special. Connolly is a UK classic-country singer, and the same blog reviewed his *Yesterday's Man* on 2026-10-30. https://rssamp.com/grateful-roots/read?p=Buzzsprout-19069819
-
 
 ### 6. SomaFM *Boot Liquor*, live Americana radio stream
 
