@@ -2,6 +2,8 @@
 
 ## My Playlist Collection
 
+I am very happy with first analysis using SmartBundle to build a free music collection.  
+
 - [50s and Early 60s](./50s-early-60s.html)
 
 Currently working through . . . 
@@ -41,15 +43,7 @@ Still listening. Even my wife loves it!
 | Hermanos Gutiérrez, *Los Ojos Del Cóndor* (album) | 2026-09-25 (release date) | [ListenBrainz](https://listenbrainz.org/album/5df27fb0-451d-4ef8-b3cc-a1af82c33e90) | Their newest album. ListenBrainz's summary says it is their seventh, on Easy Eye Sound | Metadata only |
 | Hermanos Gutiérrez feat. Leon Bridges, *Elegantly Wasted* | 2025-07-17 (release date) | [ListenBrainz](https://listenbrainz.org/album/71b61c67-8f52-40fd-a9ba-821fd3df107b) | Their guitar with a soul vocalist | Metadata only |
 
-
-
-| Artist / title | Post date | Feed link | Why it matches | Type |
-|---|---|---|---|---|
-
-| Delvon Lamarr Organ Trio, KEXP session | 2017-07-26 (recorded 2017-05-13) | [kexp.org audio](http://media.kexp.org/podcasts/instudio/media/2017-07-20_delvon_lamarr_organ_trio_05-13-17_full_performance.mp3) | Instrumental soul with prominent guitar from Jimmy James | Recording (direct MP3 in the feed; not downloaded) |
-
-
+Not wild about this guy but my wife likes soft guitar so keeping it.
 | Stan Leonard (independent artist feed) | Not verified | [rssamp.com/stan-leonard](https://rssamp.com/stan-leonard) | Self-described composed and improvised instrumental guitar with a Spanish feel | Artist feed; individual releases not checked |
-| *Strings for Palestine*, review of a various-artists album | 2026-12-08 | [Americana UK](https://americana-uk.com/strings-for-palestine-various-artists-my-heart-keeps-walking-towards-you) | A review of a 27-track album of acoustic guitar instrumentals, useful for spotting players | Text only (review) |
-| Sascha Ende feat. Folkshade, *Still the River Knows* | 2026-08-11 | [feed item](https://funk.firobe.fr/library/tracks/168296) | Fingerpicked acoustic guitar folk | Recording, but Creative Commons library music rather than an artist release |
-| Bernard Karrenbauer, *Wild Heart in the Plight* | Not verified | [rssamp.com page](https://rssamp.com/wild-heart-in-the-plight) | Raw guitar and vocals from an independent artist | Recording claimed (Wavlake); not verified |
+
+
