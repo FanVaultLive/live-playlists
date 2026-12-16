@@ -2,11 +2,14 @@
 
 ## My Playlist Collection
 
-I am very happy with first analysis using SmartBundle to build a free music collection.  This is sounds that my AI prompt brought backs.  I copied it to my discoveries.md file and then I move what I want to my playlists.  I can send a different agent.md request per what I want to find.  What has been very cool is yes some broken links and yes do have to sometimes dig to find the player but all these songs are free to listen to on my playlist.  In future SmartBundle will give you way to publish rss.xml feed from your playlist so others can follow what you find. If you update your playlist in SmartBundle it updates the rss to your followers.
-
-Open Fandom free and open from the bottom up . . .
-
 - [50s and Early 60s](./50s-early-60s.html)
+
+### 1. Jason James – *Cut The Chain* (album) 2026
+- **Listen:** YouTube video embedded in the review: https://www.youtube.com/watch?v=ujPX-Q0KpKg
+
+### 3. Dean Owens and the Sinners – *Our Favourite Sins* (album)
+
+- **Original publisher:** https://threechordsandthetruthuk.blogspot.com/2026/10/album-review-dean-owens-and-sinners-our.html
 
 Currently working through . . . 
 
