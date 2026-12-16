@@ -1,10 +1,5 @@
 # Recent searches
 
-### Seed: the band you found
-**1. The Roves, live set and interview on WFMU's Michael Shelley show**
-- Aired 2026-12-05; RSSAmp post date 2026-12-06
--  · audio post listed at https://audioboom.com/posts/8989250
-- Songs played: "I Don't Know Yet," "Fairtale," "When Grandpa Died," "Times That I've Wasted (Times Yet To Come)," "I Can't Let You In." All are live at WFMU.
 
 ### 1950s and early 60s
 **2. *Vintage Cool*, Radio 1 Timemachine (weekly "50's & 60's" show, Sep–Oct 2026)**
@@ -12,28 +7,18 @@
 - Tracks in the listings: Ann Cole – "Summer Nights"; Chan Romero – "Hippy Hippy Shake"; The Champs – "Panic Button"; Jay Brown & The Jets – "Hanky Panky"; Jeff Daniels – "Uh-Huh-Huh."
 
 **3. "Doo-Wop Groups Get Soul," WFMU *Downtown Soulville* (guest DJ Gaylord Fields)**
-- Aired 2025-10-24 · https://www.wfmu.org/playlists/shows/157300
+- Aired 2025-10-24 · [https://www.wfmu.org/playlists/shows/157300](https://wfmu.org/archiveplayer/?show=157300&archive=278299)
 - Artists: The Penguins, The Shirelles, The Marcels, The Olympics. The playlist itself notes their 1954–61 hits.
 
 **4. "We're Not The Jet Set," WFMU *Honky Tonk Radio Girl with Becky***
-- Aired 2026-07-01 · https://www.wfmu.org/playlists/shows/165955
+- Aired 2026-07-01 · [https://www.wfmu.org/playlists/shows/165955](https://wfmu.org/archiveplayer/?show=165955&archive=290759)
 - Tracks: Les Surfs – "Shoop Shoop Song," Les Vautours – "Ya Ya Twist," Les Pirates – "Twist Twist Baby," Les Champions – "Hello Mary Lou."
-
-**5. SomaFM *Illinois Street Lounge***
-- http://somafm.com/illstreet.pls (no date: it's a live stream)
 
 **6. Felix Mendelssohn's Hawaiian Serenaders – "Who's Taking You Home To-Night?" (78rpm transfer)**
 - Posted 2026-09-26. **Release date not verified** (Parlophone F 1690).
 - Source: https://archive.org/details/78_whos-taking-you-home-tonight_felix-mendelssohns-hawaiian-serenaders
 
 ### Modern takes
-**7. La Luz, KEXP session**
-- Posted 2015-09-25 · http://media.kexp.org/podcasts/instudio/media/2015-09-24_la_luz_08-06-15_full_performance.mp3
-- A Seattle surf-rock quartet playing songs from *Weirdo Shrine*. Type: recording.
-
-**8. M. Ward, KEXP session**
-- Posted 2016-03-30 · http://media.kexp.org/podcasts/instudio/media/2016-03-24_m_ward_01-12-16_full_performance.mp3
-- Songs from *More Rain*, which KEXP calls a doo-wop-influenced album. Type: recording.
 
 **9. Chemtrails, KEXP session**
 - Posted 2019-05-24 · https://omny.fm/shows/kexp-live-performances-podcast/chemtrails
@@ -45,10 +30,6 @@
 
 ## Notes
 - **Left out:** Nada Surf, Beach Fossils, the beach-house DJ mixes and the "Channel Surfing" netlabel releases. They matched the keyword but not the sound. Nothing from your excluded bands came up.
-- **Fictional items:** none appeared in the results. (Fictional "Listener" feeds from fanvaultlive.github.io do show up on RSSAmp's home page.)
-- **Unknowns:** most original release dates and audio links are unverified, as marked on each result above.
-
----
 
 Some things I noticed about the draft prompt while running it:
 - The API endpoint it names is blocked to automated tools, so the prompt could name `rssamp.com/search.md?q=…&kind=music` as the method to use. The Music filter got rid of most of the noise.
