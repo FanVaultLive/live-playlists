@@ -2,7 +2,7 @@ SmartBundle Open Fandom
 
 **Break free of the blanched music algorythm and program your own sounds with discovery agents that search open repositories for sounds according to what you want.**
 
-SmartBundles perform a number of useful purposes.a
+SmartBundles perform a number of useful purposes.
 
 A zip that can be used as an offline player and editor.
 Install on github and use Github Action Pages to share your playlists
