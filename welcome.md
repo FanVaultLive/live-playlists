@@ -1,11 +1,19 @@
-SmartBundle Open Fandom for Music Fans (here)
+SmartBundle Open Fandom
 
 **Break free of the blanched music algorythm and program your own sounds with discovery agents that search open repositories for sounds according to what you want.**
 
-1. Copy the three prompts below into your favorite AI program
+SmartBundles perform a ner of useful purposes.
+
+Provides zip for offline viewing and AI management and playlists.
+Integrates with Github and Github Action Pages for Markdown to html publising
+Share gitbub address as private or public playlists with rss feed for follow.
+
+To use the AI prompts in the SmartBundle either download or to try just copy and edit the files as shown
+
+1. Copy the three prompts below into your favorite AI program.
 2. Update Agent.md and with your own description of what you are looking for and save it.
-3. Update Sources.md and check the repositories (see below) you want to include in your search and save.
-4. Copy or upload both files and prompt.md into your favorite AI engine
+3. Update Sources.md and check the repositories (see below) to include in your search and save.
+4. Copy or upload both files and the prompt.md into your favorite AI engine
 5. Then copy and paste "Discover music for me as descibed in the attached files"
 
 You should get a report like you find under *Discoveries* shown below.
