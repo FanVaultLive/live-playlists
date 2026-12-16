@@ -2,6 +2,8 @@
 
 [The Jet Streams   Who Me?](https://radio1.rocks/app/show/24221/vintage-cool-s2026e38)
 
+[Chick-A-Boom](https://radio1.rocks/app/track/152812/joe-bataan-chick-a-boom)
+
 **2. *Vintage Cool*, Radio 1 Timemachine (weekly "50's & 60's" show, Sep–Oct 2026)**
 - Episodes dated 2026-09-04 through 2026-10-30, e.g. https://radio1.rocks/app/show/24221/vintage-cool-s2026e38
 - Tracks in the listings: Ann Cole – "Summer Nights"; Chan Romero – "Hippy Hippy Shake"; The Champs – "Panic Button"; Jay Brown & The Jets – "Hanky Panky"; Jeff Daniels – "Uh-Huh-Huh."
