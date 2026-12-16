@@ -1,4 +1,4 @@
-SmartBundle is basically a zip file using Github Action pages to create and maintain
+SmartBundle is a zip file that uses Github Action pages to create and maintain:
 
 - Your own website — Share your music, photos, stories and liner notes.
 - Discover new music — Let AI find music you'll love across the open web.
