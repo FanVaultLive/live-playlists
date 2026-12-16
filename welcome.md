@@ -6,8 +6,6 @@ With free github.io you can publish and offer your own smartbundle. Discover mus
 
 Here is example that I am currently listening to;
 
-## My Music Discovery Tools
-
 See how I discover music across the Open Web.
 
 - [My Musical Interests — agent.md](https://github.com/FanVaultLive/live-playlists/blob/main/agent.md)
