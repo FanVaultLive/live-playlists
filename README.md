@@ -1,3 +1,14 @@
+SmartBundle is basically a zip file using Github Action pages to create and maintain
+
+- Your own website — Share your music, photos, stories and liner notes.
+- Discover new music — Let AI find music you'll love across the open web.
+- Find your audience — Help musicians discover radio stations, podcasts and promotional opportunities.
+- Build your personal library — Save your discoveries and build upon them.
+- Choose your AI — No dependence on a single AI provider.
+- Connect with fans — Add collectible cards, rewards and live Backstage experiences.
+- Keep growing — A living template that becomes more valuable the more you use it.
+- Own it all — Your content, your discoveries, your website. No platform lock-in.
+
 # Fan Smart Bundle — Make it yours
 
 Open index.html after extracting the ZIP. No account needed for offline reading.
