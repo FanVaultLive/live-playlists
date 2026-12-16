@@ -1,6 +1,6 @@
 # Discovery sources
 
 - [x] RSSAmp
-- [ ] MusicBrainz
-- [ ] ListenBrainz
-- [ ] Known RSS feeds
+- [x ] MusicBrainz
+- [ x] ListenBrainz
+- [x ] Known RSS feeds
