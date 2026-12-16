@@ -3,42 +3,28 @@
 ### Seed: the band you found
 **1. The Roves, live set and interview on WFMU's Michael Shelley show**
 - Aired 2026-12-05; RSSAmp post date 2026-12-06
-- Source: https://www.wfmu.org/playlists/shows/171285 · audio post listed at https://audioboom.com/posts/8989250
+-  · audio post listed at https://audioboom.com/posts/8989250
 - Songs played: "I Don't Know Yet," "Fairtale," "When Grandpa Died," "Times That I've Wasted (Times Yet To Come)," "I Can't Let You In." All are live at WFMU.
-- Why it matches: it's the band itself, interviewed by James and Tom Wing. Michael Shelley's show describes itself as covering pop in the widest sense. Upcoming guests include The Spongetones and The Cucumbers, so the show's feed is worth following for similar bands.
-- Type: radio episode. Audio is listed but I didn't verify it plays. The WFMU tracklist isn't posted yet.
 
 ### 1950s and early 60s
 **2. *Vintage Cool*, Radio 1 Timemachine (weekly "50's & 60's" show, Sep–Oct 2026)**
 - Episodes dated 2026-09-04 through 2026-10-30, e.g. https://radio1.rocks/app/show/24221/vintage-cool-s2026e38
 - Tracks in the listings: Ann Cole – "Summer Nights"; Chan Romero – "Hippy Hippy Shake"; The Champs – "Panic Button"; Jay Brown & The Jets – "Hanky Panky"; Jeff Daniels – "Uh-Huh-Huh."
-- Why it matches: rockabilly, R&B and early rock'n'roll from that era.
-- Caveats: the years shown in the tracklists are compilation reissue dates, not original release dates. One episode (S26E42, Oct 16) is mostly 2026 tracks.
-- Type: radio show listing with tracklists. Audio not verified.
 
 **3. "Doo-Wop Groups Get Soul," WFMU *Downtown Soulville* (guest DJ Gaylord Fields)**
 - Aired 2025-10-24 · https://www.wfmu.org/playlists/shows/157300
 - Artists: The Penguins, The Shirelles, The Marcels, The Olympics. The playlist itself notes their 1954–61 hits.
-- Why it matches: vocal-group sound from the 50s and early 60s, without the Beach Boys.
-- Type: playlist page (text). WFMU usually keeps an audio archive, but I didn't verify one for this show.
 
 **4. "We're Not The Jet Set," WFMU *Honky Tonk Radio Girl with Becky***
 - Aired 2026-07-01 · https://www.wfmu.org/playlists/shows/165955
 - Tracks: Les Surfs – "Shoop Shoop Song," Les Vautours – "Ya Ya Twist," Les Pirates – "Twist Twist Baby," Les Champions – "Hello Mary Lou."
-- Why it matches: early-60s twist and French yé-yé. It's period-correct and a less-traveled route than the American beach sound.
-- Type: playlist page (text). Audio not verified.
 
 **5. SomaFM *Illinois Street Lounge***
 - http://somafm.com/illstreet.pls (no date: it's a live stream)
-- The listing describes it as classic bachelor-pad music, playful exotica and vintage sounds.
-- Why it matches: exotica and lounge are the tiki side of the beach sound.
-- Type: live radio stream. I didn't verify its content.
 
 **6. Felix Mendelssohn's Hawaiian Serenaders – "Who's Taking You Home To-Night?" (78rpm transfer)**
 - Posted 2026-09-26. **Release date not verified** (Parlophone F 1690).
 - Source: https://archive.org/details/78_whos-taking-you-home-tonight_felix-mendelssohns-hawaiian-serenaders
-- Why it matches: Hawaiian steel guitar. It's probably earlier than the 50s, so it may fall outside your range.
-- Type: recording (78 digitized from a private collection).
 
 ### Modern takes
 **7. La Luz, KEXP session**
