@@ -1,6 +1,22 @@
 # Open Web Toolkit
 
-## Discover music on the Open Web
+Acts as offline ready with customzed zip auto-generated with your data when publishing
+Install on Github and set to Github Actions:
+
+Every time you commit a change to main;  SmartBundles:
+
+1. Rebuilds your website.
+2. Converts your Markdown files to HTML.
+3. Includes your new playlists and discoveries.
+4. Updates your RSS feed.
+5. Regenerates your DirTree.
+6. Updates the SHA-256 provenance manifest.
+7. Creates a fresh smart-bundle.zip.
+8. Publishes everything to GitHub Pages.
+
+Someone downloading your Smart Bundle gets your customized content AND the publishing tools to make it their own.
+
+Discover music on the Open Web
 
 - [RSSAmp](https://rssamp.com/about): search indexed independent feeds and posts using its documented read-only search endpoint `https://rssamp.com/api/search?q=` plus URL-encoded keywords. Follow results to the original publisher. A feed listing is not proof of a playable recording.
 - [MusicBrainz](https://musicbrainz.org/doc/Search): identify artists, releases and recordings; metadata, not audio hosting.
