@@ -1,5 +1,8 @@
 # DirTree — My Music Discoveries
 
+This is a list of the files  (not including agent.md, sources.md and prompts.md) that are included in this SmartBundle.
+This SmartBundle is for music fans.   Musicians, bands and indepedant should get the [SmartBundle for Musicians](https://fanvaultlive.github.io/live-liner-notes)
+
 - [AI-INSTRUCTIONS.html](AI-INSTRUCTIONS.html)
 - [AI-INSTRUCTIONS.md](AI-INSTRUCTIONS.md)
 - [README.html](README.html)
