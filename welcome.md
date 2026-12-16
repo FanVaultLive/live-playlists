@@ -1,13 +1,19 @@
-SmartBundles Open Fandom
+SmartBundle Open Fandom for Music Fans (here)
 
-This is an experiment to provide a way to use your favorite AI to create a music discovery player that you can save and share as playlists.  The zio file contains everything you need to deploy an open fandom web address where you can control access to your sound and image files and share them with fans and collaborators in some new and interesting ways.
+**Break free of the blanched music algorythm and program your own sounds with discovery agents that search open repositories for sounds according to what you want.**
 
-Break free of the blanched music algorythm and program your own sounds with discovery agents that search open repositories for sounds according to what you want.
+1. Copy the three prompts below into your favorite AI program
+2. Update Agent.md and with your own description of what you are looking for and save it.
+3. Update Sources.md and check the repositories (see below) you want to include in your search and save.
+4. Copy or upload both files and prompt.md into your favorite AI engine
+5. Then copy and paste "Discover music for me as descibed in the attached files"
 
-All without Spotify or YouTube or other paid services.
+You should get a report like you find under *Discoveries* shown below.
+
+*Use SmartBundle on your PC to save and organize your searches and playlists.*
+*Integrates with Github.io to publish private or public playlists that friends can follow using rss.*
 
 See how I discover music across the Open Web.
-
 - [My Musical Interests — agent.md](https://github.com/FanVaultLive/live-playlists/blob/main/agent.md)
 - [My Selected Sources — sources.md](https://github.com/FanVaultLive/live-playlists/blob/main/sources.md)
 - [My AI Discovery Prompt — prompt.md](https://github.com/FanVaultLive/live-playlists/blob/main/prompt.md)
@@ -19,5 +25,5 @@ It's that simple
 - RSS / OPML: follow known publisher feeds or import subscription lists; neither is a global search engine.
 - llms.txt: optional guide to public content, not guaranteed indexing.
 
-SmartBundles
+SmartBundle for Musicians that want to find fans, collaborators and build community is [here](https://fanvaultlive.github.io/live-liner-notes/)
 
