@@ -2,15 +2,15 @@ SmartBundle Open Fandom
 
 **Break free of the blanched music algorythm and program your own sounds with discovery agents that search open repositories for sounds according to what you want.**
 
-SmartBundles perform a ner of useful purposes.
+SmartBundles perform a number of useful purposes.a
 
-Provides zip for offline viewing and AI management and playlists.
-Integrates with Github and Github Action Pages for Markdown to html publising
-Share gitbub address as private or public playlists with rss feed for follow.
+A zip that can be used as an offline player and editor.
+Install on github and use Github Action Pages to share your playlists
+Public or private playlists that friends and family can follow via RSS
 
-To use the AI prompts in the SmartBundle either download or to try just copy and edit the files as shown
+To test the agent piece is is not necessary to download the SmartBundle, instead;
 
-1. Copy the three prompts below into your favorite AI program.
+1. Copy the three prompts below into your favorite AI program after updating them with your search criteria.
 2. Update Agent.md and with your own description of what you are looking for and save it.
 3. Update Sources.md and check the repositories (see below) to include in your search and save.
 4. Copy or upload both files and the prompt.md into your favorite AI engine
@@ -33,5 +33,5 @@ It's that simple
 - RSS / OPML: follow known publisher feeds or import subscription lists; neither is a global search engine.
 - llms.txt: optional guide to public content, not guaranteed indexing.
 
-SmartBundle for Musicians that want to find fans, collaborators and build community is [here](https://fanvaultlive.github.io/live-liner-notes/)
+The SmartBundle for Musicians that want to find fans, collaborators and build community is [here](https://fanvaultlive.github.io/live-liner-notes/)
 
