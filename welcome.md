@@ -2,11 +2,7 @@ SmartBundles Open Fandom
 
 This is an experiment to provide a way to use your favorite AI to create a music discovery player that you can save and share as playlists.  The zio file contains everything you need to deploy an open fandom web address where you can control access to your sound and image files and share them with fans and collaborators in some new and interesting ways.
 
-
-
-in Open Fandom that I want to share with you.  You can download a zip file, edit its content,  send AI agents to find music for you, bring it back, save it to your discoveries file and move it to Playlists, and it doesn't stop there.
-
-With free github.io you can publish and offer your own smartbundle. Discover music, keep notes and share the songs you love. Edit your Markdown files and publish them at your github.io address.  No html required.   It's simple download open edit sources.md, agent.md and prompt.md (see below) and upload to claude code or your favorite AI with instructions --"Discover music for me according to instructions provided"
+Break free of the blanched music algorythm and program your own sounds with discovery agents that search open repositories for sounds according to what you want.
 
 All without Spotify or YouTube or other paid services.
 
