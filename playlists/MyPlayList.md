@@ -2,6 +2,9 @@
 
 ## My Playlist Collection
 
+Listening to some Charlie Crockett
+  - **Ep. 252** (2026-08-03): a Charley Crockett special. Crockett plays rough-edged Texas country and is the strongest Jerry Jeff Walker fit in this feed. He is well established rather than brand new. [Charley Crockett](https://rssamp.com/grateful-roots/read?p=Buzzsprout-19586451)
+
 - [50s and Early 60s](./50s-early-60s.html)
 
 ### 1. Jason James – *Cut The Chain* (album) 2026
