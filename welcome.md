@@ -4,9 +4,9 @@ SmartBundle Open Fandom
 
 SmartBundles perform a number of useful purposes.
 
-A zip that can be used as an offline player and editor.
-Install on github and use Github Action Pages to share your playlists
-Public or private playlists that friends and family can follow via RSS
+1. A zip that can be used as an offline player and editor.
+2. Install on github and use Github Action Pages to share your playlists.
+3. Public and/or private playlists that friends and family can follow via RSS
 
 To test the agent piece is is not necessary to download the SmartBundle, instead;
 
