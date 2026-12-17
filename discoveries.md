@@ -92,7 +92,7 @@ No unselected sources were substituted. Every result came from RSSAmp, or from t
 
 ### B3. Radio features and tributes (Cliff died 24 Nov 2025, as Urpeko Bonbarda reports)
 
-- **Maggot Brain – Many Rivers To Cross** (same station). https://www.radiocampustours.com/?p=82935
+
 - **Jimmy Cliff y Jamaica antes de Bob Marley** (Sofá Sonoro, Spanish). The pre-Marley history. https://rssamp.com/sofa-sonoro/read?p=d22c7dd0-255e-57ff-a0ba-146604ff8d89
 - **Song 182: "Many Rivers to Cross"** (A History of Rock Music in 500 Songs). https://rssamp.com/a-history-of-rock-music-in-500-songs/read?p=73c94255-aee0-559b-835c-3b89d09943aa
 - **Third World interview** (The Cut Live Podcast). The band talks about playing with Cliff. https://rssamp.com/the-cut-live-podcast/read?p=thecutlivepodcast.podbean.com%2Fbb0a2d7f-f506-3034-808f-2a2fac69c2b5
