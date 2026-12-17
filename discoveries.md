@@ -90,14 +90,8 @@ No unselected sources were substituted. Every result came from RSSAmp, or from t
 - **Why it matches:** A rare full-concert FM broadcast.
 - **Type:** **Metadata-only** from RSSAmp. No setlist or venue was visible. This is a bootleg blog, so there is **no authorized listening link**. Downloads were not checked, per the no-downloads rule.
 
-### B2. SNL S06E09 — Sally Kellerman / Jimmy Cliff (aired 2/7/81)
-- **Podcast posted:** 2026-07-21
-- **Source URL:** https://rssamp.com/the-not-ready-for-prime-time-project-an-snl-retrospective/read?p=Buzzsprout-19515292
-- **Original publisher:** Buzzsprout episode (The Not Ready for Prime Time Project)
-- **Type:** A **retrospective podcast about the 1981 TV appearance, not the performance audio**. The songs performed were not stated.
-
 ### B3. Radio features and tributes (Cliff died 24 Nov 2025, as Urpeko Bonbarda reports)
-- **Maggot Brain – Let The Power Fall** (Radio Campus Tours 99.5 FM, French). A tribute with interview excerpts. https://www.radiocampustours.com/?p=82681
+
 - **Maggot Brain – Many Rivers To Cross** (same station). https://www.radiocampustours.com/?p=82935
 - **Jimmy Cliff y Jamaica antes de Bob Marley** (Sofá Sonoro, Spanish). The pre-Marley history. https://rssamp.com/sofa-sonoro/read?p=d22c7dd0-255e-57ff-a0ba-146604ff8d89
 - **Song 182: "Many Rivers to Cross"** (A History of Rock Music in 500 Songs). https://rssamp.com/a-history-of-rock-music-in-500-songs/read?p=73c94255-aee0-559b-835c-3b89d09943aa
