@@ -1,6 +1,7 @@
 # My Playlist
 
 ## My Playlist Collection
+- **Maggot Brain – Let The Power Fall** (Radio Campus Tours 99.5 FM, French). A tribute with interview excerpts. https://www.radiocampustours.com/?p=82681
 
 Listening to some Charlie Crockett
   - **Ep. 252** (2026-08-03): a Charley Crockett special. Crockett plays rough-edged Texas country and is the strongest Jerry Jeff Walker fit in this feed. He is well established rather than brand new. [Charley Crockett](https://rssamp.com/grateful-roots/read?p=Buzzsprout-19586451)
