@@ -1,6 +1,6 @@
 from pathlib import Path
 import html, re, json, hashlib, shutil, os, zipfile, tempfile
-from urllib.parse import quote, unquote, urlsplit
+from urllib.parse import quote, unquote, urlsplit, urlunsplit
 import posixpath
 import mistune
 from xml.etree.ElementTree import Element, SubElement, tostring
@@ -92,13 +92,127 @@ player='<audio controls controlsList="nodownload" preload="metadata" src="'+html
 drop=re.search(r'\[(JOIN DROP[^\]]*)\]\((https://[^)\s]+)\)',welcome)
 cta='<a class="button" href="'+html.escape(drop[2],quote=True)+'">'+html.escape(drop[1])+'</a>' if drop else '<p>JOIN DROP · Coming soon</p>'
 if drop and 'coming soon' in drop[1].lower():cta='<p><strong>'+html.escape(drop[1])+'</strong> · <a href="'+html.escape(drop[2],quote=True)+'">Visit FanVault Live</a></p>'
+# SB-004: Open Fandom Music Player, filled from the Markdown playlists (no second playlist format).
+# Link labels follow the discovery report: Audio and explicit live streams play here; Listen, Radio and
+# Recording open the publisher's page; Source and Follow are research. Unlabeled links are listening links.
+ast=mistune.create_markdown(renderer='ast',plugins=['table','url'])
+def ast_text(n):return '\n' if n.get('type') in('softbreak','linebreak') else n['raw'] if 'raw' in n else ''.join(ast_text(c) for c in n.get('children') or [])
+def ast_links(n):return [n] if n.get('type')=='link' else [l for c in n.get('children') or [] for l in ast_links(c)]
+LABELS=(('live stream','Stream'),('stream','Stream'),('audio','Audio'),('listen','Listen'),('radio','Radio'),('recording','Recording'),('source','Source'),('original','Source'),('more coverage','Source'),('found via','Source'),('follow','Follow'))
+def link_kind(label):
+ l=label.lower().strip(' :')
+ if 'live stream' in l:return 'Stream'
+ return next((v for k,v in LABELS if re.match(re.escape(k)+r'\b',l)),None)
+def clean(t):return re.sub(r'\s+',' ',re.sub(r'[*#]+','',t)).strip(' :·|-—–(')
+def field_label(para):
+ kids=[k for k in para.get('children') or [] if ast_text(k).strip()]
+ if kids and kids[0].get('type')=='strong':
+  t=ast_text(kids[0]).strip();after=ast_text(kids[1]).lstrip() if len(kids)>1 else ''
+  if t.endswith(':') or after.startswith(':'):return t.rstrip(':').strip()
+ return None
+def labeled_links(para):
+ out,label,kids=[],None,para.get('children') or []
+ for i,k in enumerate(kids):
+  t=k.get('type')
+  if t in('softbreak','linebreak'):label=None;continue
+  if t=='strong':
+   s=ast_text(k).strip();after=ast_text(kids[i+1]).lstrip() if i+1<len(kids) else ''
+   if s.endswith(':') or after.startswith(':'):label=s.rstrip(':').strip();continue
+  out+=[(link_kind(label) if label else None,u,x) for _,u,x in web_links(k,None)]
+ return out
+def text_field(para,name):
+ m=re.search(r'(?im)^\s*'+name+r'\s*:\s*(.+)$',ast_text(para));return clean(m[1]) if m else ''
+def web_links(n,kind):return [(kind,l['attrs']['url'],ast_text(l).strip()) for l in ast_links(n) if re.match(r'https?://',l['attrs']['url'])]
+GENERIC={'here','listen','listen here','link','website','page','source','listenbrainz','musicbrainz','youtube','soundcloud','bandcamp','spotify','rssamp'}
+def generic(text,url):return not text or text==url or bool(re.match(r'https?://|[\w.-]+\.[a-z]{2,}(/\S*)?$',text)) or text.lower() in GENERIC
+def own_title(para,links,label):
+ strong=next((clean(ast_text(k)) for k in para.get('children') or [] if k.get('type')=='strong'),'') if not label else clean(label)
+ if strong:return strong
+ named=next((x for k,u,x in links if not generic(x,u)),'')
+ if named:return clean(named)
+ row=next((l for l in ast_text(para).split('\n') if '|' in l),'')
+ return next((clean(c) for c in row.split('|') if clean(c) and not clean(c)[0].isdigit()),'')
+def playlist_items(source):
+ items=[];ctx={'kind':'Listen','level':0}  # V2 report sections set the default for unlabeled links
+ def block(b):
+  t=b['type']
+  if t=='heading':
+   name,level=clean(ast_text(b)),b['attrs']['level'];kind=next((v for k,v in(('other interesting','Source'),('research diagnostics','Source'),('sources worth following','Follow')) if name.lower().startswith(k)),None)
+   if kind:ctx.update(kind=kind,level=level)
+   elif level<=ctx['level']:ctx.update(kind='Listen',level=0)
+   items.append(['head',name])
+  elif t=='list':[block(i) for i in b['children']]
+  elif t=='table':
+   head=[ast_text(c).strip() for c in b['children'][0]['children']]
+   for row in b['children'][1]['children']:
+    cells=row['children'];links=[x for i,c in enumerate(cells) for x in web_links(c,(link_kind(head[i]) if i<len(head) else None) or ctx['kind'])]
+    texts=[clean(ast_text(c)) for c in cells if not ast_links(c) and clean(ast_text(c))]
+    if links:items.append(['row',texts[0] if texts else '',links,' · '.join(texts[1:])])
+  elif t in('list_item','paragraph'):
+   para=b if t=='paragraph' else next((c for c in b.get('children') or [] if c['type'] in('paragraph','block_text')),{})
+   raw=ast_text(para).strip()
+   links=labeled_links(para);nested=[c for c in b.get('children') or [] if c['type']=='list'] if t=='list_item' else []
+   if not links and nested and own_title(para,[],None):  # titled item whose links sit in a nested list
+    links=[l for c in nested for i in c['children'] for q in i.get('children') or [] if q['type'] in('paragraph','block_text') for l in labeled_links(q)];nested=[]
+   for c in nested:block(c)
+   if not links:
+    if t=='paragraph' and raw and ([k['type'] for k in para['children'] if ast_text(k).strip()]==['strong'] or re.match(r'(\*\*|#)',raw)):items.append(['head',clean(raw)])
+    elif re.match(r'(type|why)\b',(field_label(para) or '').lower()):items.append(['note',clean(raw.split(':',1)[-1])])
+    elif (field_label(para) or '').lower()=='title':items.append(['title',clean(raw.split(':',1)[-1])])
+    return
+   known=any(k for k,_,_ in links);links=[(k or ctx['kind'],u,x) for k,u,x in links]
+   items.append(['field' if known else 'loose',own_title(para,links,None if known else field_label(para)),links,re.sub(r'\s+',' ',raw),text_field(para,'title')])
+ for b in ast(source):block(b)
+ return items
+def split_artist(t):
+ t=re.sub(r'^\s*(?:#?[A-Z]?\d+[.)]?)\s*(?:[—–-]\s+)?','',clean(t)).strip()
+ m=re.match(r'(.+?)\s+[—–]\s+(.+)$',t)
+ return (m[1].strip(),m[2].strip()) if m else ('',t)
+def make_track(title,links,note,section):
+ audio=next((l for l in links if l[0] in('Audio','Stream')),None)
+ artist,name=split_artist(title or section or 'Untitled')
+ if any(l[0]=='Recording' for l in links):note=('Recording — authorization not verified. '+(note or '')).strip()
+ tr={'title':name,'artist':artist,'note':(note or '')[:160],'links':[{'label':k,'url':u,**({'text':clean(x)} if not generic(x,u) and clean(x)!=clean(title or '') else {})} for k,u,x in links if (k,u,x)!=audio]}
+ if section and clean(section)!=clean(title or ''):tr['section']=section
+ if audio:tr['audio']={'url':audio[1],'kind':'stream' if audio[0]=='Stream' else 'audio',**({'authorized':True} if audio[0]=='Audio' else {})}
+ u=urlsplit((audio or links[0])[1].strip())
+ tr['id']='t-'+hashlib.sha256(urlunsplit((u.scheme.lower(),u.netloc.lower(),u.path or '/',u.query,'')).encode()).hexdigest()[:16]
+ return tr
+def playlist_tracks(source):
+ tracks=[];sections=[[None]]
+ for it in playlist_items(source):
+  if it[0]=='head':sections.append([it[1]])
+  else:sections[-1].append(it)
+ for sec in sections:
+  head,body=sec[0],sec[1:]
+  note=' '.join(it[1] for it in body if it[0]=='note')
+  merged=[it for it in body if it[0]=='field' or (it[0]=='loose' and not it[1] and head)]
+  named=next((it[1] for it in body if it[0]=='title'),'') or next((it[4] for it in merged if it[0]=='field' and it[4]),'')
+  if head and merged:tracks.append(make_track(clean(re.sub(r'^\s*#?[A-Z]?\d+[.)]?\s*(?:[—–-]\s+)?','',head))+' — '+named if named else head,[l for it in merged for l in it[2]],note,None))
+  for it in body:
+   if it[0]=='loose' and it not in merged:
+    title=it[1] or clean(re.split(r'https?://',it[3])[0])[:80] or 'Untitled'
+    note=re.sub(r'\s+',' ',re.sub(r'https?://\S+|[*#]+','',it[3]).replace(title,'',1)).strip(' :·|-—–') if it[1] else ''
+    tracks.append(make_track(title,it[2],note,head))
+   elif it[0]=='row':tracks.append(make_track(it[1] or head,it[2],it[3],head))
+ seen=set();return [t for t in tracks if not (t['id'] in seen or seen.add(t['id']))]
+player_lists=sorted(((p/u).with_suffix('.md') for u,_ in playlists),key=lambda f:f.relative_to(p).as_posix()!=playlist_index)
+player_data={'bundle':{'id':repo.lower(),'title':title,'join_drop':{'text':drop[1],'url':drop[2]} if drop else None},
+ 'playlists':[{'id':f.relative_to(p).with_suffix('').as_posix(),'rev':hashlib.sha256(f.read_bytes()).hexdigest(),'title':playlist_title(f),'tracks':playlist_tracks(f.read_text(encoding='utf-8'))} for f in player_lists]}
+has_player=bool(player_data['playlists'])
+if has_player:
+ blob=json.dumps(player_data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+ template=(p/'player-template.html').read_text(encoding='utf-8')
+ assert template.count('/*OFMP_DATA*/')==1
+ (out/'player.html').write_text(template.replace('/*OFMP_DATA*/',blob),encoding='utf-8')
+player_tile='<a class="tile" href="player.html"><h3>Music Player</h3></a>' if has_player else ''
 hero='<section class="hero">'+('<img alt="Album artwork" src="'+html.escape(cover_path,quote=True)+'">' if cover_path else '')+'<div><div class="kicker">Live Liner Notes</div><h1>'+html.escape(title)+'</h1><p class="lead">'+html.escape(subtitle)+'</p>'+intro_html+player+cta+'<p><a href="feed.xml">Follow via RSS</a></p></div></section>'
 details=re.sub(r'(?m)^!\[.*\]\(.*\)\s*$|^\[(?:Audio|Audio label)\]\(.*\)\s*$|^\[JOIN DROP.*\]\(.*\)\s*$|^\[Follow via RSS\]\(.*\)\s*$','',welcome)
 details=details.split('## ',1)
 tiles=''.join('<a class="tile" href="'+u+'.html"><h3>'+html.escape(t)+'</h3></a>' for t,u in nav)
-(out/'index.html').write_text(shell(title,hero+('<article class="page">'+size_images(md('## '+details[1]))+'</article>' if len(details)>1 else '')+'<h2>Inside the album</h2><div class="tiles">'+tiles+'</div><h2>Open Web Tools</h2><nav class="tiles"><a class="tile" href="dirtree.html">DirTree</a><a class="tile" href="smart-bundle.zip" download>Download Smart Bundle</a><a class="tile" href="toolkit.html">Open Web Toolkit</a></nav>'),encoding='utf-8')
+(out/'index.html').write_text(shell(title,hero+('<article class="page">'+size_images(md('## '+details[1]))+'</article>' if len(details)>1 else '')+'<h2>Inside the album</h2><div class="tiles">'+tiles+'</div><h2>Open Web Tools</h2><nav class="tiles">'+player_tile+'<a class="tile" href="dirtree.html">DirTree</a><a class="tile" href="smart-bundle.zip" download>Download Smart Bundle</a><a class="tile" href="toolkit.html">Open Web Toolkit</a></nav>'),encoding='utf-8')
 if fan:
- (out/'index.html').write_text(shell(title,'<h1>'+html.escape(title)+'</h1>'+intro_html+'<div class="tiles">'+tiles+'</div><p><a href="feed.xml">RSS</a> · <a href="dirtree.html">DirTree</a></p><a class="tile" href="smart-bundle.zip" download>Download Smart Bundle</a>'),encoding='utf-8')
+ (out/'index.html').write_text(shell(title,'<h1>'+html.escape(title)+'</h1>'+intro_html+'<div class="tiles">'+player_tile+tiles+'</div><p><a href="feed.xml">RSS</a> · <a href="dirtree.html">DirTree</a></p><a class="tile" href="smart-bundle.zip" download>Download Smart Bundle</a>'),encoding='utf-8')
 rss=Element('rss',version='2.0'); ch=SubElement(rss,'channel')
 for k,v in [('title',title+' — Live Liner Notes'),('link',base),('description',subtitle)]:SubElement(ch,k).text=v
 for slug in (['discoveries']+[f.relative_to(p).with_suffix('').as_posix() for f in sorted((p/'playlists').glob('*.md'))] if fan else ['liner-notes','track-list','backstage/index']):
@@ -145,7 +259,7 @@ with tempfile.TemporaryDirectory() as tmp:
     # The extracted copy is already the bundle; no recursive ZIP link.
     home=(offline/'index.html').read_text(encoding='utf-8').replace('<a class="tile" href="smart-bundle.zip" download>Download Smart Bundle</a>','<a class="tile" href="README.html">Make It Yours</a>')
     (offline/'index.html').write_text(home,encoding='utf-8')
-    for name in ('build-html.py','localize-images.py','bundle-policy.json','.gitignore'):
+    for name in ('build-html.py','localize-images.py','bundle-policy.json','.gitignore')+(('player-template.html',) if has_player else ()):
         shutil.copy2(p/name,offline/name)
     shutil.copytree(p/'.github',offline/'.github')
     if fan:
@@ -158,6 +272,6 @@ with tempfile.TemporaryDirectory() as tmp:
             if f.is_file():z.write(f,f.relative_to(offline).as_posix())
     with zipfile.ZipFile(out/'smart-bundle.zip') as z:
         assert z.testzip() is None
-        assert {'index.html','README.md','dirtree.json','dirtree.md','toolkit.md','provenance.json','build-html.py','.github/workflows/publish.yml'} <= set(z.namelist())
+        assert {'index.html','README.md','dirtree.json','dirtree.md','toolkit.md','provenance.json','build-html.py','.github/workflows/publish.yml'}|({'player.html','player-template.html'} if has_player else set()) <= set(z.namelist())
 write_manifest(out)
 shutil.copy2(out/'provenance.json',p/'provenance.json')
