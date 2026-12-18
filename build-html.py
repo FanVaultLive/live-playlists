@@ -1,6 +1,7 @@
 from pathlib import Path
 import html, re, json, hashlib, shutil, os, zipfile, tempfile
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urlsplit
+import posixpath
 import mistune
 from xml.etree.ElementTree import Element, SubElement, tostring
 p=Path(__file__).resolve().parent
@@ -34,6 +35,31 @@ def safe_file(match):
 def shell(t,b,prefix=''):
  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+html.escape(t)+'</title><link rel="stylesheet" href="'+prefix+'style.css"><link rel="alternate" type="application/rss+xml" href="'+prefix+'feed.xml"></head><body><header><a href="'+prefix+'index.html">Live Liner Notes</a></header><main class="wrap">'+b+'<footer>Open Fandom · <a href="'+prefix+'README.html">Make it yours</a> · <a href="'+prefix+'credits.html">Provenance</a></footer></main></body></html>'
 nav=[('The Music','track-list'),('Live Liner Notes','liner-notes'),('Meet the Artist','artist'),('Artwork Gallery','gallery'),('Collectible Cards','cards/index'),('Backstage','backstage/index'),('Follow & Respond','follow'),('Credits & Provenance','credits'),('Make It Yours','README'),('Open Web Toolkit','toolkit')]
+repo=os.environ.get('GITHUB_REPOSITORY',('example/fan-smart-bundle' if fan else 'FanVaultLive/live-liner-notes'))
+owner,name=repo.split('/')
+base='https://'+owner.lower()+'.github.io/'+('' if name.lower()==owner.lower()+'.github.io' else name+'/')
+# SB-001: automatic playlist index on the existing My Playlist page (HTML only; Markdown untouched).
+playlist_index='playlists/MyPlayList.md'
+def playlist_title(f):
+ text=f.read_text(encoding='utf-8')
+ h=re.search(r'(?m)^#[ \t]+(.+?)[ \t#]*$',text) or re.search(r'(?m)^#{1,6}[ \t]+(.+?)[ \t#]*$',text)
+ return h[1].strip() if h else re.sub(r'[-_]+',' ',f.stem).strip()
+playlists=[(f.relative_to(p).with_suffix('.html').as_posix(),playlist_title(f)) for f in sorted((p/'playlists').glob('*.md'))]
+def linked_pages(body,page):
+ found=set()
+ for href in re.findall(r'href="([^"]*)"',body):
+  href=html.unescape(href)
+  root=href.startswith(base)
+  if root:href=href[len(base):]
+  u=urlsplit(href)
+  if u.scheme or u.netloc or not u.path:continue
+  path=posixpath.normpath(posixpath.join('' if root else posixpath.dirname(page),unquote(u.path)))
+  found.add(path[:-3]+'.html' if path.endswith('.md') else path)
+ return found
+def all_playlists(body,page):
+ seen=linked_pages(body,page)|{page[:-3]+'.html'}
+ items=''.join('<li><a href="'+html.escape(quote(posixpath.relpath(u,posixpath.dirname(page))),quote=True)+'">'+html.escape(t)+'</a></li>' for u,t in playlists if u not in seen)
+ return '<section class="all-playlists"><h2>All Playlists</h2><ul>'+items+'</ul></section>' if items else ''
 for f in sorted(p.rglob('*.md')):
  if any(x.startswith('.') or x=='_site' for x in f.relative_to(p).parts):continue
  rel=f.relative_to(p)
@@ -42,7 +68,9 @@ for f in sorted(p.rglob('*.md')):
  source=f.read_text(encoding='utf-8')
  if f.name=='welcome.md':source=re.sub(r'(?m)^\[(?:Audio|Audio label)\]\(.*\)\s*$', '', source)
  body=re.sub(r'href="([^":#]+)\.md"',r'href="\1.html"',size_images(md(source)))
- dest.write_text(shell(f.stem,'<article class="page">'+body+'</article>','../'*(len(rel.parts)-1)),encoding='utf-8')
+ if rel.as_posix()==playlist_index:body+=all_playlists(body,rel.as_posix())
+ page_title=playlist_title(f) if rel.parent.as_posix()=='playlists' else f.stem
+ dest.write_text(shell(page_title,'<article class="page">'+body+'</article>','../'*(len(rel.parts)-1)),encoding='utf-8')
  # Preserve source Markdown but do not add a visible audio download link.
  shutil.copy2(f,out/rel)
 for folder in (['images'] if fan else ['images','music']):
@@ -71,9 +99,6 @@ tiles=''.join('<a class="tile" href="'+u+'.html"><h3>'+html.escape(t)+'</h3></a>
 (out/'index.html').write_text(shell(title,hero+('<article class="page">'+size_images(md('## '+details[1]))+'</article>' if len(details)>1 else '')+'<h2>Inside the album</h2><div class="tiles">'+tiles+'</div><h2>Open Web Tools</h2><nav class="tiles"><a class="tile" href="dirtree.html">DirTree</a><a class="tile" href="smart-bundle.zip" download>Download Smart Bundle</a><a class="tile" href="toolkit.html">Open Web Toolkit</a></nav>'),encoding='utf-8')
 if fan:
  (out/'index.html').write_text(shell(title,'<h1>'+html.escape(title)+'</h1>'+intro_html+'<div class="tiles">'+tiles+'</div><p><a href="feed.xml">RSS</a> · <a href="dirtree.html">DirTree</a></p><a class="tile" href="smart-bundle.zip" download>Download Smart Bundle</a>'),encoding='utf-8')
-repo=os.environ.get('GITHUB_REPOSITORY',('example/fan-smart-bundle' if fan else 'FanVaultLive/live-liner-notes'))
-owner,name=repo.split('/')
-base='https://'+owner.lower()+'.github.io/'+('' if name.lower()==owner.lower()+'.github.io' else name+'/')
 rss=Element('rss',version='2.0'); ch=SubElement(rss,'channel')
 for k,v in [('title',title+' — Live Liner Notes'),('link',base),('description',subtitle)]:SubElement(ch,k).text=v
 for slug in (['discoveries']+[f.relative_to(p).with_suffix('').as_posix() for f in sorted((p/'playlists').glob('*.md'))] if fan else ['liner-notes','track-list','backstage/index']):
