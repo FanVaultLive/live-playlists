@@ -6,6 +6,141 @@ I save my AI searches here and move them to my playlists and discard what I don'
 
 **Search date:** 2026-12-18
 
+**Musical interests:** New reggae for a Bob Marley and Jimmy Cliff fan, plus older or lesser-known radio, live and interview recordings of Marley and Cliff.
+
+## Music Discoveries
+
+### Modern reggae
+
+### #1 — Protoje
+
+**Title:** *The Art of Acceptance* (album, 13 tracks)  
+**Date:** Released 2026-04-17 (digital, worldwide), per MusicBrainz  
+**Why:** Modern roots reggae with guest spots from Damian Marley ("At We Feet") and Stephen Marley ("1000 Lashes").  
+**Interesting:** MusicBrainz lists it among the nominees for Best Reggae Album at the 2027 Grammys.  
+**Listen:** [Album on ListenBrainz](https://listenbrainz.org/album/0db6036b-59b7-4794-99fe-34b146c231e1/)  
+**Source:** [MusicBrainz release group](https://musicbrainz.org/release-group/0db6036b-59b7-4794-99fe-34b146c231e1)
+
+### #2 — Clinton Fearon
+
+**Title:** Live on KEXP studio session (Trod On, I Wanna Dance, Rock Your Bones, Vision)  
+**Date:** Recorded 2023-03-01; podcast episode dated 2023-06-06 in its feed  
+**Why:** A Jamaican roots veteran from the classic era who is still recording new albums.  
+**Interesting:** He built his first guitar himself at age 10.  
+**Audio:** [Play audio (KEXP podcast MP3)](https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/18f3a48e-1c64-43e8-96e9-aa40002038ee/054d9dc3-816b-4036-a820-b016014dcc01/audio.mp3)  
+**Listen:** [Episode page on Omny](https://omny.fm/shows/kexp-live-performances-podcast/clinton-fearon)  
+**Source:** [Live on KEXP podcast](https://omny.fm/shows/kexp-live-performances-podcast)
+
+### #3 — Protoje
+
+**Title:** Live on KEXP full performance (Criminal, Stylin', Protection, Who Knows)  
+**Date:** Recorded 2016-03-07; podcast episode published 2016-04-06  
+**Why:** Four songs from *Ancient Future*, played live in the studio by one of the leading voices of the reggae revival.  
+**Audio:** [Play audio (KEXP podcast MP3)](http://media.kexp.org/podcasts/instudio/media/2016-03-31_protoje_03-07-16_full_performance.mp3)  
+**Source:** [Live on KEXP podcast](https://omny.fm/shows/kexp-live-performances-podcast)
+
+### #4 — Karen's Roots & Toots Reggae Show (Trax FM)
+
+**Title:** Show replay, 6 December 2026  
+**Date:** Broadcast 2026-12-06  
+**Why:** Two hours of new roots, lovers rock and contemporary reggae, built around Lasai's new album *Moving in Silence*.  
+**Interesting:** This episode includes The Wailers Trio, Morgan Heritage, and Willz with Kabaka Pyramid.  
+**Radio:** [Listen to the show on hearthis.at](https://hearthis.at/k8bdngt4/karens-roots-toots-reggae-show-on-wwwtraxfmorg-6th-december-2026/)  
+**Source:** [Trax FM](https://www.traxfm.org)
+
+### #5 — Reggae Moods Podcast
+
+**Title:** Reggae Moods, Week 48 (2026)  
+**Date:** Published 2026-11-28  
+**Why:** A weekly hour of brand-new roots reggae. This episode features two new albums.  
+**Radio:** [Listen on Podomatic](https://www.podomatic.com/podcasts/reggaemoods/episodes/2026-11-28T00_00_00-08_00)  
+**Source:** [Reggae Moods Podcast](https://www.podomatic.com/podcasts/reggaemoods)
+
+### Older and lesser-known Marley and Cliff
+
+### #6 — Maggot Brain (Radio Campus Tours 99.5 FM)
+
+**Title:** "Many Rivers To Cross", the last episode of the show's Jimmy Cliff series  
+**Date:** Published 2026-03-23  
+**Why:** A deep radio dig into Cliff and his time, with Millie Small, the Slickers, Tony Tribe, Byron Lee, Dandy Livingstone, and Bob Marley & The Wailers.  
+**Interesting:** It covers reggae's bad reputation in England from 1969 to 1972, including censorship at the BBC. The show is in French.  
+**Radio:** [Play the episode (station MP3)](https://www.radiocampustours.com/media/podcast/MB/MB_20260323.mp3)  
+**Source:** [Episode page](https://www.radiocampustours.com/emissions/maggot-brain-many-rivers-to-cross/)
+
+### #7 — Bob Marley (interviews and soundcheck, 1973–1980)
+
+**Title:** Don Liponi's Bob Marley Interviews Collection (38 audio files)  
+**Date:** Recordings dated 1973–1980; uploaded 2026-12-11. The item title's date and its first file's date disagree.  
+**Why:** Rare radio and press audio, including interviews with Neville Willoughby (1978) and David Rodigan (1980), the 1978 UN Peace Medal speech, and a 1979 Ottawa soundcheck.  
+**Interesting:** It includes a 1980 conversation between Marley and Jacob Miller.  
+**Recording:** [Collection on Internet Archive](https://archive.org/details/bob-marley-1977-xx-xx-interview-with-black-reporter-magazine) ⚠️ *Authorization unverified: community upload with no license stated. Mostly speech; only the soundcheck is music.*  
+**Source:** Found through an RSSAmp search for "bob marley interview".
+
+### #8 — Bob Marley & The Wailers
+
+**Title:** Live at the Hordern Pavilion, Sydney (full concert, Survival Tour)  
+**Date:** Recorded 1979-04-27; feed entry dated 2018-11-21  
+**Why:** A complete concert from the Survival Tour. This is a rarely heard show, not a hits compilation.  
+**Recording:** [Soul of Sydney on SoundCloud](https://soundcloud.com/soulofsydney/mix112) ⚠️ *Authorization unverified. Only the feed metadata could be checked, not the page itself.*  
+**Source:** Soul of Sydney feed entry, found through RSSAmp.
+
+## Sources Worth Following
+
+- **Reggae Moods Podcast**: a new hour of current roots reggae every week. [Website](https://www.podomatic.com/podcasts/reggaemoods)
+- **Karen's Roots & Toots on Trax FM**: every Sunday, with new album previews and roots, lovers rock and contemporary reggae. [Archive on hearthis.at](https://hearthis.at/k8bdngt4/)
+- **Jah Works Radio**: a reggae radio podcast that rounds up new tunes from artists such as Koffee, Lila Iké, Protoje and Kabaka Pyramid. [Website](https://jahworksradio.com/)
+- **Riddim Megamix (Caribbean Dance Radio)**: mixes new albums and singles with older riddims. [Website](http://www.caribbeandanceradio.com/theriddimmegamix)
+- **Reggae-Unite Blog**: frequent posts on new singles and albums. It is in French. [Website](https://reggaeunite.blogspot.com/)
+- **Live on KEXP**: official studio sessions, which include reggae artists. [Podcast](https://omny.fm/shows/kexp-live-performances-podcast)
+- **RSSAmp saved searches**: subscribe to a search for any artist. **Follow:** [reggae search (.rss)](https://rssamp.com/search.rss?q=reggae)
+
+## Other Interesting Discoveries
+
+- **Chronixx, *Exile*** (album, 2025). Metadata only: MusicBrainz lists it as a nominee for Best Reggae Album at the 2027 Grammys. No listening link was verified. [MusicBrainz](https://musicbrainz.org/release-group/565346ef-0826-4c35-9cd2-f686d391ad4a)
+- **The other 2027 Best Reggae Album nominees** (metadata): Buju Banton, *Too Too Bad*; Ziggy Marley, *Brightside*; Runkus, *SUPERNOVA*; Shaggy, *Lottery*. [MusicBrainz series](https://musicbrainz.org/series/d209d0d9-34dc-4058-a996-eb69d092b3b7)
+- **Kabaka Pyramid, *Rebel Music – The Lyrics Tape*** (2026). Article with a tracklist; one track features the late Peter Tosh. [Reggae-Unite post](https://reggaeunite.blogspot.com/2026/08/kabaka-pyramid-rebel-music-lyrics-tape.html)
+- **Jimmy Cliff, *Spirit That Unites (Live Old Roslyn '78)*** (Wolf Tree, digital, 2025-02-06). Metadata only. This is a 1978 live recording on a label that often reissues broadcasts, so authorization is unverified. [MusicBrainz](https://musicbrainz.org/release-group/2c9931f2-9a09-47e5-bb41-8555fd6ad78a)
+- **Jimmy Cliff, Park West, Chicago, 1978-11-11 (FM broadcast)**. Feed metadata only, from a fan bootleg blog. Likely unauthorized, and the page could not be checked. [Blog post](https://so-many-roads-boots.blogspot.com/2026/11/jimmy-cliff-1978-11-11-chicago-il-fm.html)
+- **A History of Rock Music in 500 Songs, "Many Rivers to Cross"** (2025-12-18). History podcast episode on Cliff and the birth of reggae. [Episode](https://500songs.com/podcast/song-182-many-rivers-to-cross-by-jimmy-cliff/)
+- **Interview: Lee Jaffe on Bob Marley** (LEGENDS podcast, 2025-10-23). Interview with a friend of Marley's who played with The Wailers. [Episode](https://alldayvinyl.podbean.com/e/revolutionary-beats-the-hidden-story-of-lee-jaffe-and-bob-marley/)
+- **Interview: Ansel Cridland of The Meditations** (KGNU, 2026-08-26). He talks about working with Marley and Lee "Scratch" Perry. [Episode](https://soundcloud.com/kgnumusic/interview-ansel-cridland-of)
+
+## Research Diagnostics
+
+- **Selected sources:** RSSAmp, MusicBrainz, ListenBrainz and Known RSS feeds were all checked in `sources.md`.
+- **RSSAmp:**
+  - The API (`/api/search?q=`) was refused by the fetch tool because the site's robots rules disallow it. This was an access failure, not an empty result.
+  - The public search interface worked through a browser (`/search.md?q=`). Successful queries: `reggae`, `reggae&kind=music`, `bob marley interview`, `bob marley live concert`, `jimmy cliff`, `new roots reggae album 2026`, `protoje`, `kabaka pyramid`.
+  - Two queries ran successfully but returned nothing: `wailers radio broadcast`, and `chronixx OR protoje OR koffee` (the OR syntax isn't supported).
+- **MusicBrainz:**
+  - The `ws/2` API was blocked by robots rules in the fetch tool and by the workspace network allowlist.
+  - The public search pages worked through a browser: a release-group search for `protoje`, and the advanced query `artist:"Jimmy Cliff" AND secondarytype:live` (10 results).
+  - Verified IDs:
+    - Protoje, *The Art of Acceptance*: release group `0db6036b-59b7-4794-99fe-34b146c231e1`
+    - Chronixx, *Exile*: release group `565346ef-0826-4c35-9cd2-f686d391ad4a`
+    - Jimmy Cliff, *Spirit That Unites*: release group `2c9931f2-9a09-47e5-bb41-8555fd6ad78a`
+    - Grammy Best Reggae Album nominees: series `d209d0d9-34dc-4058-a996-eb69d092b3b7`
+- **ListenBrainz:**
+  - The API host was blocked by the workspace network allowlist.
+  - The public album page for *The Art of Acceptance* loaded. It showed 1.7K plays from 219 listeners, a "Play album" button, and links to official streaming services.
+  - No tokens were used, and no personal recommendations are claimed. The site notes that its statistics are currently unstable.
+- **Known RSS feeds:** None were supplied, so none were read.
+- **Results:** About 250 feed entries were reviewed. Most rejections were promotional DJ mixes with unclear rights, news articles, sponsored entries, and an unrelated "Bob" call-in show. Duplicate entries, such as the Jimmy Cliff Chicago post, the Dubhed post and repeated NamNam entries, were removed.
+- **Date verification:** Release dates come from MusicBrainz release events. Episode and broadcast dates come from the source page or feed entry. Recording dates are as each source states them; the Marley collection has inconsistent dates.
+- **Listening links:**
+  - The MP3 links for Clinton Fearon, Protoje and Maggot Brain were taken from the publishers' own pages or feed enclosures.
+  - The hearthis.at player and the Podomatic and ListenBrainz players were confirmed on their pages.
+  - **No playback was tested.**
+- **Authorization limits:**
+  - Item #7 is a community upload with no license stated.
+  - Item #8's SoundCloud page couldn't be fetched (robots rules), so only its feed metadata was checked.
+  - The Wolf Tree release and the Chicago FM bootleg are flagged as likely or possibly unauthorized.
+- **Other uncertainties:** The Grammy-nominee status comes from MusicBrainz data and news feeds, not from the Recording Academy. Jimmy Cliff's death in November 2025 is reported by several feed entries; it was not checked independently.
+
+# Music Discovery Report
+
+**Search date:** 2026-12-18
+
 **Musical interests:** A Bob Marley and Jimmy Cliff fan looking for modern reggae and reggae-inspired music, plus rarer radio sessions, live recordings and broadcasts beyond the familiar hits.
 
 ---

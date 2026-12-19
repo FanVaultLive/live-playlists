@@ -13,6 +13,16 @@ A personal collection of roots reggae discoveries.
 ---
 ## A. Rare / obscure Bob Marley & The Wailers
 
+### #2 — Clinton Fearon
+
+**Title:** Live on KEXP studio session (Trod On, I Wanna Dance, Rock Your Bones, Vision)  
+**Date:** Recorded 2023-03-01; podcast episode dated 2023-06-06 in its feed  
+**Why:** A Jamaican roots veteran from the classic era who is still recording new albums.  
+**Interesting:** He built his first guitar himself at age 10.  
+**Audio:** [Play audio (KEXP podcast MP3)](https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/18f3a48e-1c64-43e8-96e9-aa40002038ee/054d9dc3-816b-4036-a820-b016014dcc01/audio.mp3)  
+**Listen:** [Episode page on Omny](https://omny.fm/shows/kexp-live-performances-podcast/clinton-fearon)  
+**Source:** [Live on KEXP podcast](https://omny.fm/shows/kexp-live-performances-podcast)
+
 ### A1. Bob Marley and The Wailers — BBC Sessions 1973
 - **Recorded:** June and November 1973, London (BBC). The June session includes Bunny Wailer and Peter Tosh. The November session has no Bunny Wailer.
 - **Setlist:** Concrete Jungle, Rastaman Chant, Slave Driver / Kinky Reggae, Can't Blame the Youth, Get Up Stand Up
