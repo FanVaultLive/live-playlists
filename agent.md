@@ -1,3 +1,3 @@
 # My musical interests
 
-I now want to understand if there is anything like modern reggae music.  I just love Bob Marley and Jimmy Cliff.  Is there any recent music that is reggae or reggae inspired. Also can you find old radio shows or orginal bob marley and jimmy cliff shows that maybe more obscure and not just same hits like.
+I  want you specifically to look at a period of Jerry Garcia's lead guitarist for the Grateful Deads musical life as a solo artist during the late 1970s in San Francisco  specifically if you can sounds from club in Palo Alto called the Keystone  (I believe) where he played with Mel Saunders, and John Kahn   can you find me recordings, radio shows, broadcasts about that period of Jerry Garcia's musical journey.
