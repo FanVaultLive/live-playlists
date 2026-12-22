@@ -4,6 +4,228 @@ I save my AI searches here and move them to my playlists and discard what I don'
 
 # Music Discovery Report
 
+**Search date:** 2026-12-22
+
+**Musical interests:** Jerry Garcia's late-1970s club music away from the Grateful Dead, especially Keystone Palo Alto with Merl Saunders and John Kahn.
+
+**Listening summary:** 9 discoveries: 0 authorized direct audio files, 0 live streams, 2 official releases on streaming services, and 7 free recordings on the Internet Archive whose authorization is unverified.
+
+**About the club:** You remembered correctly. Keystone Palo Alto was at 260 S. California Avenue. It was a club called Sophie's until the owners of Keystone Berkeley took it over in early 1977. The late-1970s band with Garcia, Saunders and Kahn together was **Reconstruction**, active January to September 1979. In 1977 and 1978 Garcia and Kahn played there as the **Jerry Garcia Band**, without Saunders.
+
+## Music Discoveries
+
+## Garcia, Saunders and Kahn: Reconstruction, 1979
+
+### #1 — Reconstruction
+
+**Title:** Live at Keystone Palo Alto, full show (11 tracks, about 2 hours)
+
+**Date:** Recorded 1979-07-08; uploaded 2025-11-06
+
+**Why:** The closest match to your request: Garcia, Saunders and Kahn at the Palo Alto club, from master soundboard reels.
+
+**Interesting:** "Dear Prudence" from this night was officially released on *The Very Best of Jerry Garcia* (2006).
+
+**Recording:** [Recording page](https://archive.org/details/jg79-07-08.004435.recon.sbd.imgoinmad.sbeok.t-flac16)
+
+**Source:** [JerryBase show record](https://jerrybase.com/events/19790708-01)
+
+*Authorization unverified. The taper's notes say Keystone Berkeley, but the archive title and JerryBase say Palo Alto.*
+
+### #2 — Reconstruction
+
+**Title:** Live at Keystone Palo Alto (10 tracks, about 85 minutes)
+
+**Date:** Recorded 1979-06-17; uploaded 2025-11-06
+
+**Why:** The same trio and club, with horns and a jazz-funk feel, from a master soundboard reel.
+
+**Interesting:** Includes a 12-minute "Another Star" and a 14-minute "Lyinda."
+
+**Recording:** [Recording page](https://archive.org/details/jg79-06-17.027920.recon.sbd.warner.sbeok.t-flac16)
+
+*Authorization unverified. The first and last tracks are marked as cut.*
+
+### #3 — Reconstruction
+
+**Title:** Live at Keystone Palo Alto, first set only (7 tracks, about 61 minutes)
+
+**Date:** Recorded 1979-07-07; uploaded 2025-11-06
+
+**Why:** The night before #1, with long versions of "Do I Move You?" and "Another Star."
+
+**Interesting:** Transferred from the soundboard cassette master by Charlie Miller in 2010.
+
+**Recording:** [Recording page](https://archive.org/details/jg79-07-07.106974.recon.sbd-set1.miller.fix.t-flac16)
+
+*Authorization unverified.*
+
+### #4 — Reconstruction
+
+**Title:** The Old Waldorf, San Francisco: KSAN 95 FM broadcast (2 parts, about 91 minutes)
+
+**Date:** Recorded 1979-05-18; uploaded 2024-09-20
+
+**Why:** A San Francisco radio broadcast of Garcia, Saunders and Kahn, from the right year and city.
+
+**Interesting:** Includes songs from both the early and late shows.
+
+**Recording:** [Recording page](https://archive.org/details/reconstruction-saunders-garcia-old-waldorf-1979)
+
+*Authorization unverified. Uploaded by a collector, not by KSAN.*
+
+### #5 — Reconstruction
+
+**Title:** Rancho Nicasio, Marin County: KPFA-FM recording (two sets)
+
+**Date:** Listed as 1979-03-07; uploaded 2021-01-21
+
+**Why:** An early concert by the Garcia, Saunders and Kahn band, recorded by Berkeley's KPFA.
+
+**Interesting:** The uploader says it may or may not have aired at the time.
+
+**Recording:** [Recording page](https://archive.org/details/garcia-reconstruction-1979-san-rafael-kpfa)
+
+*Authorization unverified. Uploaded by a collector, not by KPFA.*
+
+## Garcia and Kahn: Jerry Garcia Band, without Saunders
+
+### #6 — Jerry Garcia Band
+
+**Title:** Pure Jerry: San Francisco Bay Area 1978
+
+**Date:** Recorded February and June 1978; released 2009-08-31
+
+**Why:** An official release with three songs from Keystone Palo Alto: "Let Me Roll It," "Gomorrah" and "I'll Be With Thee."
+
+**Interesting:** Those three are from June 18, 1978. "Tore Up Over You" is from Keystone Berkeley eight days earlier.
+
+**Listen:** [Listen to music](https://music.apple.com/us/album/pure-jerry-bay-area-1978-live/1139026627)
+
+**Source:** [Original publisher](https://jerrygarcia.com/album/pure-jerry-jerry-garcia-band-san-francisco-bay-area-1978/)
+
+### #7 — Jerry Garcia Band
+
+**Title:** GarciaLive Volume Seven: Sophie's, Palo Alto
+
+**Date:** Recorded 1976-11-08; released 2016-08-19
+
+**Why:** A full official show from the same club, recorded shortly before it became Keystone Palo Alto.
+
+**Interesting:** Recorded by Betty Cantor-Jackson; the reels were rediscovered among the "Houseboat Tapes."
+
+**Listen:** [Listen to music](https://open.spotify.com/album/066yxVSrSYP2FrJ2yxK8QP)
+
+**Source:** [Original publisher](https://jerrygarcia.com/album/garcialive-volume-seven-sophies-palo-alto/)
+
+### #8 — Jerry Garcia Band
+
+**Title:** Live at Keystone Palo Alto (8 tracks, about 100 minutes)
+
+**Date:** Recorded 1979-12-21; uploaded 2025-11-06
+
+**Why:** Garcia back at the club three months after Reconstruction ended, from a soundboard source.
+
+**Interesting:** Includes a 17-minute "Positively 4th Street" and a 14-minute "The Harder They Come."
+
+**Recording:** [Recording page](https://archive.org/details/jg79-12-21.013232.jgb.sbd.sbefail.t-flac16)
+
+*Authorization unverified. The notes list several tape splices.*
+
+### #9 — Jerry Garcia Band
+
+**Title:** Live at Keystone Palo Alto, second set only (5 tracks, about 68 minutes)
+
+**Date:** Recorded 1977-07-03; uploaded 2025-11-04
+
+**Why:** The club in its first year, with Garcia, Kahn, Keith and Donna Godchaux, Ron Tutt and Maria Muldaur.
+
+**Interesting:** Three of the five songs are by Bob Dylan, including a 17-minute "Knockin' on Heaven's Door."
+
+**Recording:** [Recording page](https://archive.org/details/jg77-07-03.083722.jgb.s2.sbd.gmb.t-flac16)
+
+*Authorization unverified.*
+
+## Sources Worth Following
+
+No RSS feed was verified for any of these, so none is listed.
+
+- **Jerry Garcia official site:** official releases, band histories and show listings. [Website](https://jerrygarcia.com/band/reconstruction/)
+- **JerryBase:** setlists, musicians and known recordings for each show. [Website](https://jerrybase.com/events/19790708-01)
+- **FM Radio Archive:** the Internet Archive collection holding #4 and #5. [Website](https://archive.org/details/fmradioarchive)
+- **Lost Live Dead:** detailed research on Garcia's Bay Area club years. [Website](http://lostlivedead.blogspot.com/search/label/Reconstruction)
+
+## Other Interesting Discoveries
+
+- **Article:** [Revisiting Reconstruction](https://liveforlivemusic.com/features/revisiting-reconstruction-jerry-garcia-short-lived-jazz-funk-squad-1979/), a history of the 1979 band from Live for Live Music.
+- **Article:** [Keystone Berkeley history](http://lostlivedead.blogspot.com/2010/12/2119-university-avenue-berkeley-ca.html), covering the sister club and how Palo Alto opened.
+- **Interview:** [Bill Vitt on his Keystone years](https://jambands.com/features/2012/11/16/bill-vitt-remembers-his-keystone-companions-jerry-garcia-and-merl-saunders/), from the drummer on *Live at Keystone*. That album has Garcia, Saunders and Kahn, but was recorded in Berkeley in July 1973.
+- **Official release, mostly outside your dates:** [GarciaLive Volume 21](https://jerrygarcia.com/album/garcialive-volume-21-february-13th-1976-keystone-berkeley/), Keystone Berkeley, February 1976, with extra songs from Sophie's in Palo Alto.
+- **Audience tape:** [Keystone Palo Alto, 1978-06-18](https://archive.org/details/jg78-06-18.jgb.fob.riley-menke.motb.0095.101073.flac16), the night that supplied three songs on #6. Authorization unverified; page not opened.
+
+## Research Diagnostics
+
+### Selected sources
+
+RSSAmp, MusicBrainz, ListenBrainz and Known RSS Feeds. Checkbox variants such as `[x ]` and `[ x]` were read as selected.
+
+### Access by source
+
+| Source | Outcome |
+|---|---|
+| RSSAmp | **Search not completed.** The API blocks automated access (robots rules). The homepage loaded. A web search limited to rssamp.com returned nothing. This does not show that RSSAmp has no matches. |
+| MusicBrainz | **Partial.** Its search page blocks automated access. Artist and series records were found through a web search limited to musicbrainz.org. |
+| ListenBrainz | **Successful.** The first 25 playlist results had nothing relevant. The album search found #6, *The Very Best of Jerry Garcia* and one 1979 Reconstruction listing. The site warned that statistics and playlists were unstable. |
+| Known RSS Feeds | **Not searched.** No feed addresses were supplied. |
+
+### Beyond the selected sources
+
+RSSAmp search was blocked and the metadata sites host no audio. General web search was therefore used to find publisher and archive pages. Most listening links, including all the Internet Archive recordings, came from that route.
+
+### Queries
+
+- RSSAmp: `jerry garcia keystone`, `jerry garcia band` (both blocked)
+- MusicBrainz: `keystone jerry garcia` (blocked)
+- ListenBrainz: `jerry garcia keystone` (playlists), `jerry garcia reconstruction` (albums)
+- Web: combinations of Garcia, Saunders, Kahn, Reconstruction, Keystone Palo Alto, Sophie's, radio broadcast and podcast
+
+### Rejected or merged
+
+- A second transfer of the 1979-12-21 show was merged into #8.
+- *Live at Keystone* and the 1974 Keystone Berkeley releases fall outside the late 1970s.
+- YouTube uploads of the 1979-07-08 show were left out in favor of the archive page. The "Dear Prudence" video was unavailable when opened.
+- No podcast episode specifically about this subject was found.
+
+### Dates
+
+Recording dates come from archive pages, JerryBase and jerrygarcia.com. The date of #5 rests on the uploader's listing alone.
+
+### Audio and playback
+
+- No **Audio** label is used because no direct file could be confirmed as authorized.
+- Direct MP3 files do exist on the Internet Archive pages. One was tested, from #2: `https://archive.org/download/jg79-06-17.027920.recon.sbd.warner.sbeok.t-flac16/reconstruction79-06-17d1t05.mp3`. It opened as audio and its timer advanced in a browser (10:36 long). Sound quality was not assessed.
+- Archive pages #1, #3, #4, #8 and #9 were opened and showed a player with a track list. They were not played. Pages #2 and #5 were read as text.
+- Nothing was tested in the Smart Bundle Music Player.
+
+### Listening links
+
+The Apple Music (#6) and Spotify (#7) links were confirmed through search listings, not opened. Full playback may need an account or subscription.
+
+### Authorization
+
+- #6 and #7 are listed as releases on the official Jerry Garcia site.
+- #1, #2, #3, #8 and #9 were uploaded by one collector to the Live Music Archive's Taper's Section. #4 and #5 were uploaded by another collector.
+- No license was found on any of these pages. Public availability is not proof of permission.
+
+### Identifiers
+
+- MusicBrainz release group, #6: `b3e98f23-d1f9-490f-986e-6c97aabafa11`
+- MusicBrainz release group, *The Very Best of Jerry Garcia*: `a68eeae4-effd-4d5f-be47-507ef4f9dd62`
+- MusicBrainz artist, Reconstruction: `454b237c-f4dd-47dc-a12a-a914af51b5ba`
+- MusicBrainz series, GarciaLive (includes #7): `6bb3486b-2da9-4f88-976c-27f1b4a47d5e`
+
+# Music Discovery Report
+
 **Search date:** 2026-12-18
 
 **Musical interests:** New reggae for a Bob Marley and Jimmy Cliff fan, plus older or lesser-known radio, live and interview recordings of Marley and Cliff.
