@@ -1,6 +1,4 @@
 
-## Music Discoveries
-
 ## Garcia, Saunders and Kahn: Reconstruction, 1979
 
 ### #1 — Reconstruction
