@@ -1,3 +1,3 @@
 # My musical interests
 
-I  want you specifically to look at a period of Jerry Garcia's lead guitarist for the Grateful Deads musical life as a solo artist during the late 1970s in San Francisco  specifically if you can sounds from club in Palo Alto called the Keystone  (I believe) where he played with Mel Saunders, and John Kahn   can you find me recordings, radio shows, broadcasts about that period of Jerry Garcia's musical journey.
+I want to explore more information about Sam Cooke and specifically a change is going to come.  Can you also include people that influence Sam Cook and his style as musicians that he influenced and whose sound is similar to Same Cook.  Give me a introduction to that era in music with some links to sounds that influence the musican Sam Cook
