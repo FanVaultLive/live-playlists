@@ -1,6 +1,24 @@
 
 ## Garcia, Saunders and Kahn: Reconstruction, 1979
 
+
+
+### #8 — Jerry Garcia Band
+
+This is a great recording and similar set list to what I heard at Keystone in 1977
+
+**Title:** Live at Keystone Palo Alto (8 tracks, about 100 minutes)
+
+**Date:** Recorded 1979-12-21; uploaded 2025-11-06
+
+**Why:** Garcia back at the club three months after Reconstruction ended, from a soundboard source.
+
+**Interesting:** Includes a 17-minute "Positively 4th Street" and a 14-minute "The Harder They Come."
+
+**Recording:** [Recording page](https://archive.org/details/jg79-12-21.013232.jgb.sbd.sbefail.t-flac16)
+
+*Authorization unverified. The notes list several tape splices.*
+
 ### #1 — Reconstruction
 
 **Title:** Live at Keystone Palo Alto, full show (11 tracks, about 2 hours)
@@ -103,19 +121,6 @@
 
 **Source:** [Original publisher](https://jerrygarcia.com/album/garcialive-volume-seven-sophies-palo-alto/)
 
-### #8 — Jerry Garcia Band
-
-**Title:** Live at Keystone Palo Alto (8 tracks, about 100 minutes)
-
-**Date:** Recorded 1979-12-21; uploaded 2025-11-06
-
-**Why:** Garcia back at the club three months after Reconstruction ended, from a soundboard source.
-
-**Interesting:** Includes a 17-minute "Positively 4th Street" and a 14-minute "The Harder They Come."
-
-**Recording:** [Recording page](https://archive.org/details/jg79-12-21.013232.jgb.sbd.sbefail.t-flac16)
-
-*Authorization unverified. The notes list several tape splices.*
 
 ### #9 — Jerry Garcia Band
 
